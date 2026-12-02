@@ -1,0 +1,65 @@
+{
+ "n": 63,
+ "unit": 6,
+ "topic": "",
+ "title": "Top 10 Tips for Collecting Data",
+ "videoId": "Bc745by-sfc",
+ "videoTitle": "Top 10 Topics and Tips for Collecting Data | AP Statistics",
+ "intro": "Review how to recognize a sampling method, explain bias and justify the scope of a study’s conclusions.",
+ "moments": [
+  {
+   "t": 0,
+   "type": "Overview",
+   "title": "Start the video",
+   "text": "Review how to recognize a sampling method, explain bias and justify the scope of a study’s conclusions."
+  }
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "decision",
+   "tab": "Review guide",
+   "kicker": "AP Statistics review",
+   "title": "What to understand and show",
+   "cards": [
+    {
+     "letter": "1",
+     "name": "Trace how units were selected",
+     "text": "Identify the population, sampling frame and random selection process. A sample from each subgroup is stratified, while a one-stage cluster sample takes every unit in randomly selected clusters."
+    },
+    {
+     "letter": "2",
+     "name": "Explain who is missed",
+     "text": "Undercoverage means part of the population is missing or hard to reach by design. Nonresponse occurs when selected individuals do not provide data."
+    },
+    {
+     "letter": "3",
+     "name": "Describe the experimental design",
+     "text": "State the experimental units, treatments and response. If blocking is used, describe the block variable and random assignment within each block."
+    },
+    {
+     "letter": "4",
+     "name": "Justify the scope",
+     "text": "Connect generalization to random selection and cause and effect to random assignment. Refer to both decisions if the question asks about both."
+    }
+   ],
+   "notes": [
+    {
+     "label": "Sample response",
+     "text": "The researchers randomly assigned the volunteers to two instruction methods, so a difference in their scores can be attributed to the assigned method. Since the volunteers were not randomly sampled, that result does not by itself establish the effect for every student at the school."
+    }
+   ],
+   "columns": []
+  }
+ ],
+ "review": {
+  "status": "approved",
+  "flags": [
+   {
+    "kind": "timestamps",
+    "text": "Chapter links beyond the start of the video are pending caption review."
+   }
+  ]
+ },
+ "footer": "Detailed video timestamps are pending."
+}

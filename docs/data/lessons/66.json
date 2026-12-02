@@ -1,0 +1,65 @@
+{
+ "n": 66,
+ "unit": 6,
+ "topic": "",
+ "title": "Top 5 Tips for the Binomial Distribution",
+ "videoId": "ZoPvujZwu-c",
+ "videoTitle": "Top 5 Tips for the Binomial Distribution [AP Statistics]",
+ "intro": "Review when a count is binomial, how to calculate exact or cumulative probabilities and how to explain the result.",
+ "moments": [
+  {
+   "t": 0,
+   "type": "Overview",
+   "title": "Start the video",
+   "text": "Review when a count is binomial, how to calculate exact or cumulative probabilities and how to explain the result."
+  }
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "decision",
+   "tab": "Review guide",
+   "kicker": "AP Statistics review",
+   "title": "What to understand and show",
+   "cards": [
+    {
+     "letter": "1",
+     "name": "Check all four conditions",
+     "text": "Check binary outcomes, independent trials, a fixed trial count and the same probability of success on each trial."
+    },
+    {
+     "letter": "2",
+     "name": "Distinguish exact and cumulative",
+     "text": "Use an exact probability for one count. Use a sum, a cumulative calculation or a complement for a range."
+    },
+    {
+     "letter": "3",
+     "name": "Explain the formula",
+     "text": "The combination term counts placements of the successes and the other factors give the probability of one such arrangement."
+    },
+    {
+     "letter": "4",
+     "name": "Interpret the model in context",
+     "text": "The model mean $np$ is the expected count over many repetitions. Its standard deviation is $\\sqrt{np(1-p)}$ and is measured in counts."
+    }
+   ],
+   "notes": [
+    {
+     "label": "Sample response",
+     "text": "If $X$ counts successes, the probability of at least one success is $P(X\\ge 1)=1-P(X=0)$. Show the trial count and success probability used in the calculation."
+    }
+   ],
+   "columns": []
+  }
+ ],
+ "review": {
+  "status": "approved",
+  "flags": [
+   {
+    "kind": "timestamps",
+    "text": "Chapter links beyond the start of the video are pending caption review."
+   }
+  ]
+ },
+ "footer": "Detailed video timestamps are pending."
+}

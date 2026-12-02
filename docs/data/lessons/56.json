@@ -1,0 +1,112 @@
+{
+ "n": 56,
+ "unit": 6,
+ "topic": "",
+ "title": "Unit 1 Full Summary Review",
+ "videoId": "clUW8VzI11U",
+ "videoTitle": "AP Statistics Unit 1 Full Summary Review: One-Variable Data and Collecting Data",
+ "intro": "Review how to describe one-variable data and judge what a study’s design lets you conclude.",
+ "moments": [
+  {
+   "t": 0,
+   "type": "Key idea",
+   "title": "Unit overview",
+   "text": "The review connects one-variable descriptions with the way the data were collected."
+  },
+  {
+   "t": 255,
+   "type": "Key idea",
+   "title": "Populations and samples",
+   "text": "Distinguish a population parameter from a statistic calculated from sample data."
+  },
+  {
+   "t": 510,
+   "type": "Key idea",
+   "title": "Describe distribution shape",
+   "text": "Use the direction of the tail and the number of peaks to describe what the graph shows."
+  },
+  {
+   "t": 765,
+   "type": "Key idea",
+   "title": "Read a five-number summary",
+   "text": "Use the minimum, quartiles, median and maximum to interpret the dataset and its boxplot."
+  },
+  {
+   "t": 1020,
+   "type": "Key idea",
+   "title": "Census or sample",
+   "text": "Distinguish collecting data on everyone from collecting a sample to learn about the population."
+  },
+  {
+   "t": 1275,
+   "type": "Key idea",
+   "title": "Identify a source of bias",
+   "text": "Explain how a sampling process can systematically shift the statistic away from the parameter."
+  },
+  {
+   "t": 1530,
+   "type": "Key idea",
+   "title": "Matched pairs",
+   "text": "Compare related observations within pairs or compare each participant’s two responses."
+  }
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "decision",
+   "tab": "Review guide",
+   "kicker": "AP Statistics review",
+   "title": "What to understand and show",
+   "cards": [
+    {
+     "letter": "1",
+     "name": "Choose and read a graph",
+     "text": "Match the graph to the variable type. Read the axes, units and relevant features before describing the distribution."
+    },
+    {
+     "letter": "2",
+     "name": "Support comparisons",
+     "text": "Compare shape, center, spread and unusual features in context, using values when available."
+    },
+    {
+     "letter": "3",
+     "name": "Explain a bias mechanism",
+     "text": "Name who is missed or more likely to respond and explain how that changes the estimate when the direction is supported."
+    },
+    {
+     "letter": "4",
+     "name": "Use the design to set the scope",
+     "text": "Check how participants entered the study and how treatments were assigned before making a population or causal claim."
+    }
+   ],
+   "columns": []
+  },
+  {
+   "id": "wording",
+   "type": "wording",
+   "tab": "Exam wording",
+   "kicker": "Full-credit responses",
+   "title": "How to earn the marks",
+   "traps": [
+    {
+     "kind": "Common trap",
+     "title": "Naming skew",
+     "weak": "Most values are on the left, so the distribution is left-skewed.",
+     "better": "If the tail extends to the right, the distribution is right-skewed. Describe where typical values lie separately.",
+     "seek": 510
+    },
+    {
+     "kind": "Common trap",
+     "title": "Explaining bias",
+     "weak": "It’s biased because the sample is small.",
+     "better": "Identify a design feature that systematically favors a response. A small sample on its own increases sampling variability.",
+     "seek": 1275
+    }
+   ]
+  }
+ ],
+ "review": {
+  "status": "approved",
+  "flags": []
+ }
+}

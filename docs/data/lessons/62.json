@@ -1,0 +1,124 @@
+{
+ "n": 62,
+ "unit": 6,
+ "topic": "",
+ "title": "Top 10 Tips for Exploring One-Variable Data",
+ "videoId": "XONusCmRE18",
+ "videoTitle": "Top 10 Tips and Topics from Exploring One Variable Data | AP Statistics",
+ "intro": "Review how to justify a comparison, identify potential outliers and interpret changes in how data are measured.",
+ "moments": [
+  {
+   "t": 24,
+   "type": "Key idea",
+   "title": "Describe a distribution",
+   "text": "Describe shape, center, spread and notable features in context."
+  },
+  {
+   "t": 180,
+   "type": "Key idea",
+   "title": "Compare mean and median",
+   "text": "Use the direction of skew to explain how the tail can pull the mean away from the median."
+  },
+  {
+   "t": 224,
+   "type": "Key idea",
+   "title": "Locate the median in a histogram",
+   "text": "Use cumulative frequencies to locate the middle observation or observations."
+  },
+  {
+   "t": 311,
+   "type": "Key idea",
+   "title": "Compare measures of spread",
+   "text": "Use the IQR for the width of the middle half and standard deviation for variability around the mean."
+  },
+  {
+   "t": 376,
+   "type": "Key idea",
+   "title": "Apply the IQR outlier rule",
+   "text": "Calculate the lower and upper fences and compare observed values with the relevant fence."
+  },
+  {
+   "t": 535,
+   "type": "Key idea",
+   "title": "Construct a modified boxplot",
+   "text": "Draw the box and median, extend whiskers to the nonoutlier extremes and plot outliers separately."
+  },
+  {
+   "t": 693,
+   "type": "Key idea",
+   "title": "Effects of a linear transformation",
+   "text": "Adding the same value shifts location measures. Multiplying changes spread by the magnitude of the multiplier."
+  },
+  {
+   "t": 783,
+   "type": "Key idea",
+   "title": "Combine category proportions",
+   "text": "Use the underlying counts or weight each group’s proportion by its size."
+  },
+  {
+   "t": 893,
+   "type": "Key idea",
+   "title": "Normal model calculations",
+   "text": "Use a standardized value or technology to connect a given threshold to a Normal area."
+  }
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "decision",
+   "tab": "Review guide",
+   "kicker": "AP Statistics review",
+   "title": "What to understand and show",
+   "cards": [
+    {
+     "letter": "1",
+     "name": "Describe only what the display supports",
+     "text": "Use a histogram or dotplot to discuss peaks. A boxplot summarizes quartiles and potential outliers."
+    },
+    {
+     "letter": "2",
+     "name": "Compare in context",
+     "text": "Name both groups and compare the same feature. Include values or appropriate units whenever the information is provided."
+    },
+    {
+     "letter": "3",
+     "name": "Show the outlier rule",
+     "text": "Compute the relevant fence and compare the observed value. A value beyond the fence is a potential outlier."
+    },
+    {
+     "letter": "4",
+     "name": "Use the right scale",
+     "text": "For a positive change of units, multiply both location and spread by the scale factor. Adding a constant changes location while leaving spread unchanged."
+    }
+   ],
+   "columns": []
+  },
+  {
+   "id": "wording",
+   "type": "wording",
+   "tab": "Exam wording",
+   "kicker": "Full-credit responses",
+   "title": "How to earn the marks",
+   "traps": [
+    {
+     "kind": "Common trap",
+     "title": "Reading a modified boxplot",
+     "weak": "The end of the right whisker is always the maximum.",
+     "better": "The right whisker ends at the highest value within the upper fence. Any higher outliers appear as separate points.",
+     "seek": 535
+    },
+    {
+     "kind": "Common trap",
+     "title": "Combining proportions",
+     "weak": "Average the two group percentages to get the combined percentage.",
+     "better": "Add the counts from both groups and divide by the combined sample size. The simple average gives the right weighting when the group sizes are equal.",
+     "seek": 783
+    }
+   ]
+  }
+ ],
+ "review": {
+  "status": "approved",
+  "flags": []
+ }
+}

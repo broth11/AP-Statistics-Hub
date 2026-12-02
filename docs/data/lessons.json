@@ -451,67 +451,157 @@
    "status": "live"
   },
   {
-   "n": 26,
+   "n": 56,
    "unit": 6,
    "topic": "",
-   "title": "FRQ #1 strategy",
-   "videoId": "STOsZSDHv-A",
-   "transcript": "26-STOsZSDHv-A.txt",
-   "status": "transcript"
-  },
-  {
-   "n": 38,
-   "unit": 6,
-   "topic": "",
-   "title": "FRQ #3 strategy",
-   "videoId": "rBH2lrokFU0",
-   "transcript": "38-rBH2lrokFU0.txt",
-   "status": "transcript"
+   "title": "Unit 1 Full Summary Review",
+   "videoId": "clUW8VzI11U",
+   "transcript": "56-clUW8VzI11U.txt",
+   "status": "live"
   },
   {
    "n": 28,
    "unit": 6,
    "topic": "",
-   "title": "Unit 1 Review, Part A: Exploring One-Variable Data",
+   "title": "Unit 1A Exploring One-Variable Data Review",
    "videoId": "y3-_cbFkq0Q",
    "transcript": "28-y3-_cbFkq0Q.txt",
-   "status": "transcript"
+   "status": "live"
+  },
+  {
+   "n": 62,
+   "unit": 6,
+   "topic": "",
+   "title": "Top 10 Tips for Exploring One-Variable Data",
+   "videoId": "XONusCmRE18",
+   "transcript": "",
+   "status": "live"
   },
   {
    "n": 29,
    "unit": 6,
    "topic": "",
-   "title": "Unit 1 Review, Part B: Collecting Data",
+   "title": "Unit 1B Collecting Data Review",
    "videoId": "XaNyNVGVEm8",
    "transcript": "29-XaNyNVGVEm8.txt",
-   "status": "transcript"
+   "status": "live"
+  },
+  {
+   "n": 63,
+   "unit": 6,
+   "topic": "",
+   "title": "Top 10 Tips for Collecting Data",
+   "videoId": "Bc745by-sfc",
+   "transcript": "",
+   "status": "live"
   },
   {
    "n": 30,
    "unit": 6,
    "topic": "",
-   "title": "Unit 2 Review, Part A: Two Categorical Variables and Probability",
+   "title": "Unit 2A Categorical Variables and Probability Review",
    "videoId": "im1o4yDSyNI",
    "transcript": "30-im1o4yDSyNI.txt",
-   "status": "transcript"
+   "status": "live"
+  },
+  {
+   "n": 68,
+   "unit": 6,
+   "topic": "",
+   "title": "Top 5 Tips for Basic Probability",
+   "videoId": "6gBi7sa1ZLE",
+   "transcript": "",
+   "status": "live"
   },
   {
    "n": 31,
    "unit": 6,
    "topic": "",
-   "title": "Unit 2 Review, Part B: Random Variables and Probability Distributions",
+   "title": "Unit 2B Random Variables and Probability Distributions Review",
    "videoId": "ShvNEcdgHLU",
    "transcript": "31-ShvNEcdgHLU.txt",
-   "status": "transcript"
+   "status": "live"
   },
   {
-   "n": 56,
+   "n": 64,
    "unit": 6,
    "topic": "",
-   "title": "Unit 1 Review (2027): One-Variable Data and Collecting Data",
-   "videoId": "clUW8VzI11U",
-   "transcript": "56-clUW8VzI11U.txt",
-   "status": "transcript"
+   "title": "Binomial Distribution with Desmos",
+   "videoId": "91e8on9g2P0",
+   "transcript": "",
+   "status": "live"
+  },
+  {
+   "n": 65,
+   "unit": 6,
+   "topic": "",
+   "title": "Normal Distribution with Desmos",
+   "videoId": "YPuIjHqvY0o",
+   "transcript": "",
+   "status": "live"
+  },
+  {
+   "n": 66,
+   "unit": 6,
+   "topic": "",
+   "title": "Top 5 Tips for the Binomial Distribution",
+   "videoId": "ZoPvujZwu-c",
+   "transcript": "",
+   "status": "live"
+  },
+  {
+   "n": 67,
+   "unit": 6,
+   "topic": "",
+   "title": "Top 5 Tips for Random Variables",
+   "videoId": "fLWYQXvmFFA",
+   "transcript": "",
+   "status": "live"
+  },
+  {
+   "n": 59,
+   "unit": 6,
+   "topic": "",
+   "title": "Unit 3 Confidence Intervals Review",
+   "videoId": "PY5KgTBAyiM",
+   "transcript": "unit-summaries/05-PY5KgTBAyiM.txt",
+   "status": "live"
+  },
+  {
+   "n": 60,
+   "unit": 6,
+   "topic": "",
+   "title": "Unit 3 Hypothesis Tests Review",
+   "videoId": "KCLGlu-VsH0",
+   "transcript": "unit-summaries/06-KCLGlu-VsH0.txt",
+   "status": "live"
+  },
+  {
+   "n": 61,
+   "unit": 6,
+   "topic": "",
+   "title": "Top 10 Tips for Unit 3 Proportions",
+   "videoId": "UiFzLs3XINs",
+   "transcript": "",
+   "status": "live"
+  },
+  {
+   "n": 26,
+   "unit": 6,
+   "topic": "",
+   "title": "How to Crush FRQ 1",
+   "videoId": "STOsZSDHv-A",
+   "transcript": "26-STOsZSDHv-A.txt",
+   "status": "live"
+  },
+  {
+   "n": 38,
+   "unit": 6,
+   "topic": "",
+   "title": "How to Crush FRQ 3",
+   "videoId": "rBH2lrokFU0",
+   "transcript": "38-rBH2lrokFU0.txt",
+   "status": "live"
   },
   {
    "n": 57,

@@ -1,0 +1,130 @@
+{
+ "n": 61,
+ "unit": 6,
+ "topic": "",
+ "title": "Top 10 Tips for Unit 3 Proportions",
+ "videoId": "UiFzLs3XINs",
+ "videoTitle": "TOP 10 Tips for AP Statistics Unit 3 Inference for Proportions",
+ "intro": "Use ten tips to review parameters, tails, pooled estimates, errors, power and confidence for proportions.",
+ "moments": [
+  {
+   "t": 0,
+   "type": "Key idea",
+   "title": "Proportion inference checklist",
+   "text": "The video previews common reasoning and communication demands across intervals and tests."
+  },
+  {
+   "t": 179,
+   "type": "Key idea",
+   "title": "Hypotheses and parameters",
+   "text": "Write hypotheses using population proportions and the alternative direction stated by the claim."
+  },
+  {
+   "t": 520,
+   "type": "Key idea",
+   "title": "Place your sample in the null model",
+   "text": "The position of the sample statistic under the null explains the test statistic and tail area."
+  },
+  {
+   "t": 817,
+   "type": "Key idea",
+   "title": "Interpreting a p-value",
+   "text": "Say what was assumed and what would count as at least as extreme."
+  },
+  {
+   "t": 910,
+   "type": "Key idea",
+   "title": "Concluding from a test",
+   "text": "Translate the significance comparison into an evidence statement about the alternative."
+  },
+  {
+   "t": 1106,
+   "type": "Key idea",
+   "title": "Standard deviation and standard error",
+   "text": "Distinguish a null-model standard deviation from a standard error estimated from sample information."
+  },
+  {
+   "t": 1232,
+   "type": "Key idea",
+   "title": "Pooling proportions",
+   "text": "Pool successes and sample sizes when testing equality of two population proportions."
+  },
+  {
+   "t": 1494,
+   "type": "Key idea",
+   "title": "Type I and Type II errors",
+   "text": "Connect each error to the decision made and what is actually true."
+  },
+  {
+   "t": 1752,
+   "type": "Key idea",
+   "title": "Power",
+   "text": "Power is the probability of rejecting a false null for a specified alternative value."
+  },
+  {
+   "t": 2210,
+   "type": "Key idea",
+   "title": "Confidence level",
+   "text": "Describe confidence using the long-run proportion of intervals that capture the parameter."
+  }
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "decision",
+   "tab": "Review guide",
+   "kicker": "AP Statistics review",
+   "title": "What to understand and show",
+   "cards": [
+    {
+     "letter": "1",
+     "name": "Set up the problem",
+     "text": "Define parameters, name the procedure and use the research question to choose hypotheses and a tail when testing."
+    },
+    {
+     "letter": "2",
+     "name": "Choose the right model",
+     "text": "Use the null proportion for a one-proportion test and pool for a two-proportion test of equality. Use separate sample proportions for a two-proportion interval."
+    },
+    {
+     "letter": "3",
+     "name": "Describe errors in context",
+     "text": "State the conclusion that would be reached and the actual population condition that makes it wrong."
+    },
+    {
+     "letter": "4",
+     "name": "Explain power and confidence clearly",
+     "text": "Power is conditional on a specified true alternative. Confidence is long-run coverage across repeated samples."
+    }
+   ],
+   "columns": []
+  },
+  {
+   "id": "wording",
+   "type": "wording",
+   "tab": "Exam wording",
+   "kicker": "Full-credit responses",
+   "title": "How to earn the marks",
+   "traps": [
+    {
+     "kind": "Common trap",
+     "title": "Type I error",
+     "weak": "A Type I error means we made the wrong choice.",
+     "better": "A Type I error would be concluding that the true defect rate increased when the rate actually remained at the benchmark.",
+     "seek": 1494
+    },
+    {
+     "kind": "Common trap",
+     "title": "Power and sample size",
+     "weak": "Using a larger sample changes the population effect.",
+     "better": "A larger sample reduces sampling variability, so the same true departure is more likely to produce a result that leads to rejecting the null.",
+     "seek": 1752
+    }
+   ]
+  }
+ ],
+ "review": {
+  "status": "approved",
+  "flags": []
+ }
+}
