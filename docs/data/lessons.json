@@ -496,6 +496,15 @@
    "status": "live"
   },
   {
+   "n": 57,
+   "unit": 6,
+   "topic": "",
+   "title": "Unit 2 Full Summary Review",
+   "videoId": "XqbpuK23nVg",
+   "transcript": "57-XqbpuK23nVg.txt",
+   "status": "live"
+  },
+  {
    "n": 30,
    "unit": 6,
    "topic": "",
@@ -602,15 +611,6 @@
    "videoId": "rBH2lrokFU0",
    "transcript": "38-rBH2lrokFU0.txt",
    "status": "live"
-  },
-  {
-   "n": 57,
-   "unit": 6,
-   "topic": "",
-   "title": "Unit 2 Review (2027): Probability, Random Variables and Distributions",
-   "videoId": "XqbpuK23nVg",
-   "transcript": "57-XqbpuK23nVg.txt",
-   "status": "transcript"
   }
  ]
 }

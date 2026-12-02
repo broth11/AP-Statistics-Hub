@@ -1,0 +1,184 @@
+{
+ "n": 57,
+ "unit": 6,
+ "topic": "",
+ "title": "Unit 2 Full Summary Review",
+ "videoId": "XqbpuK23nVg",
+ "videoTitle": "AP Statistics Unit 2 Full Summary Review: Probability, Random Variables and Distributions",
+ "intro": "Review Unit 2 from two-way tables and probability rules through binomial and Normal models and the sampling distribution of a mean.",
+ "moments": [
+  {
+   "t": 0,
+   "type": "Overview",
+   "title": "Full Unit 2 review",
+   "text": "Start with categorical data and probability, then use distributions to model counts, measurements and sample means."
+  },
+  {
+   "t": 102,
+   "type": "Visual",
+   "title": "Read relative frequencies from a two-way table",
+   "text": "Use the full table for joint and marginal proportions. For a conditional proportion, restrict the denominator to the given group."
+  },
+  {
+   "t": 235,
+   "type": "Concept",
+   "title": "Use conditional proportions to assess association",
+   "text": "Compare the proportion who drive among seniors with the corresponding proportion among juniors."
+  },
+  {
+   "t": 309,
+   "type": "Procedure",
+   "title": "Design a probability simulation",
+   "text": "Assign random digits to outcomes, define one repetition and estimate the probability from the fraction of repetitions where the event occurs."
+  },
+  {
+   "t": 442,
+   "type": "Concept",
+   "title": "Use probability rules and complements",
+   "text": "An event and its complement have probabilities that add to one. Find the probability of at least one occurrence by subtracting the probability of none from one."
+  },
+  {
+   "t": 517,
+   "type": "Concept",
+   "title": "Distinguish disjoint events from independent events",
+   "text": "Disjoint events cannot both occur. Independent events leave each other’s probabilities unchanged."
+  },
+  {
+   "t": 572,
+   "type": "Formula",
+   "title": "Find a conditional probability",
+   "text": "Start with the event after ‘given.’ Divide the probability of the intersection by the probability of that conditioning event."
+  },
+  {
+   "t": 614,
+   "type": "Procedure",
+   "title": "Multiply along a probability tree",
+   "text": "Use the probability of the first event and the conditional probability on the next branch. Without replacement, the first outcome can change the second probability."
+  },
+  {
+   "t": 804,
+   "type": "Concept",
+   "title": "Check independence",
+   "text": "Check that conditioning leaves a probability unchanged or that the intersection is the product of the marginal probabilities."
+  },
+  {
+   "t": 970,
+   "type": "Formula",
+   "title": "Calculate an inclusive ‘or’ probability",
+   "text": "Add the individual probabilities and subtract the intersection so that outcomes in both events are counted once."
+  },
+  {
+   "t": 1046,
+   "type": "Definition",
+   "title": "Build a discrete probability distribution",
+   "text": "List each possible numerical outcome with its probability. Check that the probabilities add to one."
+  },
+  {
+   "t": 1155,
+   "type": "Formula",
+   "title": "Interpret expected value and standard deviation",
+   "text": "Expected value is a long-run average. Standard deviation describes the typical distance from that average in the original units."
+  },
+  {
+   "t": 1293,
+   "type": "Definition",
+   "title": "Recognize a binomial count",
+   "text": "Check binary outcomes, independent trials, a fixed trial count and a constant success probability."
+  },
+  {
+   "t": 1504,
+   "type": "Worked example",
+   "title": "Choose the correct binomial counts",
+   "text": "Use the free-throw example to distinguish a single count from an event that includes multiple counts."
+  },
+  {
+   "t": 1611,
+   "type": "Concept",
+   "title": "Use a Normal model and the empirical rule",
+   "text": "Use the mean and standard deviation to locate the center and scale. Probabilities are areas under the curve."
+  },
+  {
+   "t": 1743,
+   "type": "Worked example",
+   "title": "Find a Normal probability from a cutoff",
+   "text": "Identify the tail or interval before calculating the area. Use a z-score or the original measurement scale."
+  },
+  {
+   "t": 1828,
+   "type": "Worked example",
+   "title": "Find a Normal cutoff from an area",
+   "text": "Start with the specified area and work back to a cutoff in the original units."
+  },
+  {
+   "t": 1929,
+   "type": "Concept",
+   "title": "Distinguish measurements from sample means",
+   "text": "A sampling distribution describes the statistic across repeated samples of a fixed size. The Normal approximation for sample means improves as the sample size increases."
+  },
+  {
+   "t": 2027,
+   "type": "Practice",
+   "title": "Pause for the three-question check",
+   "text": "Test independence, find the mean of a binomial count and calculate a Normal probability before watching the solutions."
+  }
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "decision",
+   "tab": "Review guide",
+   "kicker": "AP Statistics review",
+   "title": "What to understand and show",
+   "columns": [],
+   "cards": [
+    {
+     "letter": "1",
+     "name": "Name the denominator",
+     "text": "For a conditional proportion, use the total in the conditioning group. Compare the same response across groups when assessing association."
+    },
+    {
+     "letter": "2",
+     "name": "Translate the event before calculating",
+     "text": "Write the event in words or notation, then choose the probability rule. Show how you accounted for an overlap, a complement or a conditional branch."
+    },
+    {
+     "letter": "3",
+     "name": "Justify the distribution",
+     "text": "Define the random variable with units or a count. For a binomial model, verify the four conditions and state the trial count and success probability."
+    },
+    {
+     "letter": "4",
+     "name": "Distinguish a value, area and sample mean",
+     "text": "Report a Normal probability as an area and a percentile as a cutoff with units. If the question concerns sample means, use the sampling distribution and its spread."
+    }
+   ]
+  },
+  {
+   "id": "wording",
+   "type": "wording",
+   "tab": "Exam wording",
+   "kicker": "Full-credit responses",
+   "title": "How to earn the marks",
+   "traps": [
+    {
+     "kind": "Common trap",
+     "title": "Reverse conditional probabilities",
+     "weak": "The probability a driver is a senior is 0.60, because 45 of the 75 seniors drive.",
+     "better": "Among 80 drivers, 45 are seniors, so the probability a driver is a senior is $45/80=0.5625$. The 0.60 answers the question about driving given senior status.",
+     "seek": 572
+    },
+    {
+     "kind": "Common trap",
+     "title": "Interpret a percentile cutoff",
+     "weak": "The fastest 10% has a probability of 23.6.",
+     "better": "The cutoff for the fastest 10% of deliveries is about 23.6 minutes. Under the model, about 10% of deliveries take less than that time.",
+     "seek": 1828
+    }
+   ]
+  }
+ ],
+ "review": {
+  "status": "approved",
+  "flags": []
+ }
+}
