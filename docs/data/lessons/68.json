@@ -10,8 +10,74 @@
   {
    "t": 0,
    "type": "Overview",
-   "title": "Start the video",
-   "text": "Translate probability wording into an event and justify the rule you choose."
+   "title": "Five probability scenarios",
+   "text": "The examples move from event rules to trees, tables, repeated trials and sampling with or without replacement."
+  },
+  {
+   "t": 62,
+   "type": "Formula",
+   "title": "Find an inclusive ‘or’ probability",
+   "text": "Add the two probabilities and account for their intersection. If events are disjoint the intersection is zero."
+  },
+  {
+   "t": 165,
+   "type": "Concept",
+   "title": "Independence and overlap",
+   "text": "Independent events can occur together. Use the product of their probabilities to find the intersection when independence is given."
+  },
+  {
+   "t": 289,
+   "type": "Worked example",
+   "title": "Set up the medical-test example",
+   "text": "Distinguish the prevalence of the disease from the probabilities of a positive test in the two groups."
+  },
+  {
+   "t": 386,
+   "type": "Procedure",
+   "title": "Build the probability tree",
+   "text": "Multiply along a path to find a joint probability. To find a positive-test probability, add both disjoint paths to a positive test."
+  },
+  {
+   "t": 576,
+   "type": "Worked example",
+   "title": "Find the probability of disease given a positive result",
+   "text": "Expand the denominator to include every positive result. The numerator includes only the true-positive path."
+  },
+  {
+   "t": 739,
+   "type": "Worked example",
+   "title": "Read a two-way table",
+   "text": "For a union, use the overall sample and count any shared cell once."
+  },
+  {
+   "t": 883,
+   "type": "Worked example",
+   "title": "Find a conditional probability from a table",
+   "text": "The group named after ‘given’ determines the denominator. Count only that group, then find how many also meet the other condition."
+  },
+  {
+   "t": 1026,
+   "type": "Worked example",
+   "title": "Add probabilities of distinct paths to the same total",
+   "text": "List the orders that give the requested total over two plays. Multiply along an ordered pair and add the separate possibilities."
+  },
+  {
+   "t": 1251,
+   "type": "Worked example",
+   "title": "Draw two marbles with replacement",
+   "text": "For the same color twice, multiply the probabilities within each color and add over the distinct colors."
+  },
+  {
+   "t": 1374,
+   "type": "Concept",
+   "title": "Draw without replacement",
+   "text": "The first draw changes the second probability. Use the remaining count and remaining total for an exact calculation."
+  },
+  {
+   "t": 1443,
+   "type": "Concept",
+   "title": "Interpret the 10% condition",
+   "text": "For a small sampling fraction, dependence from sampling without replacement can be negligible for modeling. Exact conditional probabilities still change."
   }
  ],
  "sections": [
@@ -54,12 +120,6 @@
  ],
  "review": {
   "status": "approved",
-  "flags": [
-   {
-    "kind": "timestamps",
-    "text": "Chapter links beyond the start of the video are pending caption review."
-   }
-  ]
- },
- "footer": "Detailed video timestamps are pending."
+  "flags": []
+ }
 }

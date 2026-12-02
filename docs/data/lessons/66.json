@@ -10,8 +10,68 @@
   {
    "t": 0,
    "type": "Overview",
-   "title": "Start the video",
-   "text": "Review when a count is binomial, how to calculate exact or cumulative probabilities and how to explain the result."
+   "title": "The five binomial tips",
+   "text": "The review uses a darts example to connect the model conditions, probability calculations and distribution summaries."
+  },
+  {
+   "t": 54,
+   "type": "Concept",
+   "title": "Tip 1. Decide if the count is binomial",
+   "text": "Check binary outcomes, independent trials, a fixed trial count and the same success probability on each trial."
+  },
+  {
+   "t": 206,
+   "type": "Worked example",
+   "title": "Apply the four conditions to darts",
+   "text": "Define success as hitting the bullseye. Use the fixed number of throws and the stated success probability."
+  },
+  {
+   "t": 271,
+   "type": "Formula",
+   "title": "Tip 2. Find the probability of one count",
+   "text": "The combination term counts where the successes can occur. Multiply by the probability of one arrangement."
+  },
+  {
+   "t": 379,
+   "type": "Worked example",
+   "title": "Exactly three bullseyes",
+   "text": "To find the probability of three successes in seven throws, account for all ways to place the three successes and four failures."
+  },
+  {
+   "t": 642,
+   "type": "Concept",
+   "title": "Tip 3. Combine probabilities across counts",
+   "text": "Use a sum over the relevant counts or use the complement when it has fewer terms."
+  },
+  {
+   "t": 841,
+   "type": "Worked example",
+   "title": "At least one bullseye",
+   "text": "Find the probability of no bullseyes and subtract it from one."
+  },
+  {
+   "t": 891,
+   "type": "Calculator",
+   "title": "Tip 4. Use exact and cumulative outputs",
+   "text": "Use an exact output for one count. A lower-tail cumulative output includes its integer endpoint."
+  },
+  {
+   "t": 1045,
+   "type": "Worked example",
+   "title": "At least five successes",
+   "text": "For the upper tail including five, a lower-tail complement must stop at four."
+  },
+  {
+   "t": 1144,
+   "type": "Formula",
+   "title": "Tip 5. Find the mean and standard deviation",
+   "text": "Use $np$ and $\\sqrt{np(1-p)}$. The mean is the long-run average number of successes per run."
+  },
+  {
+   "t": 1210,
+   "type": "Exam wording",
+   "title": "Interpret a noninteger expected count",
+   "text": "An expected value such as 0.91 bullseyes describes an average across many sets of throws. Each individual set has a whole-number count."
   }
  ],
  "sections": [
@@ -54,12 +114,6 @@
  ],
  "review": {
   "status": "approved",
-  "flags": [
-   {
-    "kind": "timestamps",
-    "text": "Chapter links beyond the start of the video are pending caption review."
-   }
-  ]
- },
- "footer": "Detailed video timestamps are pending."
+  "flags": []
+ }
 }

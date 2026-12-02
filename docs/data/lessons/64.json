@@ -10,8 +10,74 @@
   {
    "t": 0,
    "type": "Overview",
-   "title": "Start the video",
-   "text": "Translate a binomial probability into a Desmos calculation and make your model and event clear in an AP response."
+   "title": "Binomial review",
+   "text": "The video works through one exact count, a lower tail and an upper tail with three calculators."
+  },
+  {
+   "t": 66,
+   "type": "Concept",
+   "title": "Check the binomial model",
+   "text": "A representative handles 15 independent calls. Each call has two outcomes and a 0.70 probability of being resolved on the first try."
+  },
+  {
+   "t": 111,
+   "type": "Definition",
+   "title": "Define the random variable",
+   "text": "Let $X$ count the calls resolved on the first try among the 15 calls. A count from 0 to 15 is possible."
+  },
+  {
+   "t": 154,
+   "type": "Formula",
+   "title": "Name the inputs to the model",
+   "text": "Identify the trial count and success probability before writing the probability of a particular value of $X$."
+  },
+  {
+   "t": 226,
+   "type": "Worked example",
+   "title": "Exactly 10 calls",
+   "text": "Use $P(X=10)$. The combination factor counts the different positions of the 10 successful calls among the 15."
+  },
+  {
+   "t": 294,
+   "type": "Calculator",
+   "title": "Desmos for one exact count",
+   "text": "Create a binomial distribution with $n=15$ and $p=0.70$. Select the plotted dot for 10 successes to read its probability."
+  },
+  {
+   "t": 510,
+   "type": "Worked example",
+   "title": "Fewer than eight calls",
+   "text": "Translate $X<8$ to $X\\le 7$ before choosing a calculator endpoint."
+  },
+  {
+   "t": 580,
+   "type": "Calculator",
+   "title": "Desmos for a lower tail",
+   "text": "Select the left cumulative region and enter 7. An upper bound of 8 would include one extra count."
+  },
+  {
+   "t": 715,
+   "type": "Worked example",
+   "title": "At least three calls",
+   "text": "Translate at least three to $X\\ge 3$. One compact written setup is $1-P(X\\le 2)$."
+  },
+  {
+   "t": 805,
+   "type": "Exam wording",
+   "title": "Show the complement in the reasoning",
+   "text": "Write the event and its complement before using technology. This shows which counts the answer includes."
+  },
+  {
+   "t": 838,
+   "type": "Calculator",
+   "title": "Desmos for an upper tail",
+   "text": "Select the right cumulative region and enter 3 to include the probability of exactly three successes."
+  },
+  {
+   "t": 966,
+   "type": "Exam wording",
+   "title": "Use technology and show the setup",
+   "text": "The calculator gives the numerical probability. Your response identifies the distribution, its parameters and the event you calculated."
   }
  ],
  "sections": [
@@ -47,6 +113,10 @@
     {
      "label": "Sample response",
      "text": "Let $X$ be the number of orders that arrive late among 10 independent orders, each with a 0.20 chance of arriving late. With $X\\sim\\operatorname{Bin}(10,0.20)$, $P(X\\ge 2)=1-P(X\\le 1)\\approx 0.6242$."
+    },
+    {
+     "label": "Show the setup",
+     "text": "For an exact count, write $P(X=k)$ with the binomial model and its inputs. For a cumulative question, show the inequality or complement you actually computed. Include the numerical probability."
     }
    ],
    "columns": []
@@ -54,12 +124,6 @@
  ],
  "review": {
   "status": "approved",
-  "flags": [
-   {
-    "kind": "timestamps",
-    "text": "Chapter links beyond the start of the video are pending caption review."
-   }
-  ]
- },
- "footer": "Detailed video timestamps are pending."
+  "flags": []
+ }
 }

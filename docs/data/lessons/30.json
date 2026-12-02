@@ -9,57 +9,105 @@
  "moments": [
   {
    "t": 0,
-   "type": "Key idea",
+   "type": "Overview",
    "title": "Categorical variables and probability",
-   "text": "The review starts with two-way tables and moves to event relationships."
+   "text": "Preview two-way tables, association and probability rules."
   },
   {
-   "t": 255,
-   "type": "Key idea",
-   "title": "Read joint, marginal and conditional proportions",
-   "text": "Identify the numerator and choose the denominator from the population named in the question."
+   "t": 107,
+   "type": "Concept",
+   "title": "Read a two-way table",
+   "text": "Use the grand total for marginal and joint relative frequencies. Limit the denominator to the given group for a conditional relative frequency."
   },
   {
-   "t": 510,
-   "type": "Key idea",
-   "title": "Compare conditional distributions",
-   "text": "Compare the same response across categories to assess a possible association."
+   "t": 299,
+   "type": "Visual",
+   "title": "Read a segmented bar chart",
+   "text": "Compare the relative sizes of the segments for the same response, even when the groups are different sizes."
   },
   {
-   "t": 1020,
-   "type": "Key idea",
-   "title": "Simulate repeated outcomes",
-   "text": "Use random trials that model the situation and estimate a probability from the share of repetitions meeting the criterion."
+   "t": 392,
+   "type": "Concept",
+   "title": "Use conditional distributions to assess association",
+   "text": "Compare the tardy proportion for different transportation groups. A change in that proportion suggests an association."
   },
   {
-   "t": 1275,
-   "type": "Key idea",
-   "title": "Identify the event after ‘given’",
-   "text": "The conditioning event is the restricted set on which the probability is based."
+   "t": 838,
+   "type": "Definition",
+   "title": "Probability as a long-run frequency",
+   "text": "Estimate a probability by repeating a random process and recording the proportion of repetitions with the outcome."
   },
   {
-   "t": 1530,
-   "type": "Key idea",
-   "title": "Test for independence",
-   "text": "For independent events, the joint probability is the product of the marginal probabilities."
+   "t": 985,
+   "type": "Procedure",
+   "title": "Design a simulation",
+   "text": "Assign random outcomes in a way that reflects the scenario, define a repetition and record whether the event happened."
   },
   {
-   "t": 1785,
-   "type": "Key idea",
-   "title": "Avoid double counting",
-   "text": "When finding an inclusive ‘or’, subtract the intersection from the sum of the probabilities."
+   "t": 1138,
+   "type": "Concept",
+   "title": "Complements, unions and disjoint events",
+   "text": "The complement is everything outside the event. Disjoint events share no outcomes."
   },
   {
-   "t": 2295,
-   "type": "Key idea",
-   "title": "Read a probability tree",
-   "text": "Follow a path for a joint event and add relevant disjoint paths for a total."
+   "t": 1269,
+   "type": "Definition",
+   "title": "Choose the denominator for ‘given’",
+   "text": "Restrict the sample space to the event named after ‘given’."
   },
   {
-   "t": 3060,
-   "type": "Key idea",
+   "t": 1327,
+   "type": "Formula",
+   "title": "Use the addition rule",
+   "text": "Add the two probabilities and subtract the overlap so outcomes in both events are counted once."
+  },
+  {
+   "t": 1526,
+   "type": "Formula",
+   "title": "Multiply marginals when events are independent",
+   "text": "Independence lets you calculate the joint probability as the product of the marginal probabilities."
+  },
+  {
+   "t": 1726,
+   "type": "Worked example",
+   "title": "Find a union from a table",
+   "text": "In the school and slushy example, subtract the count in both categories when finding the number in either category."
+  },
+  {
+   "t": 2010,
+   "type": "Worked example",
+   "title": "Check independence in context",
+   "text": "Compare the probability of preferring red slushies given the school with the overall probability of preferring red slushies."
+  },
+  {
+   "t": 2064,
+   "type": "Worked example",
+   "title": "Use independent branches",
+   "text": "Find joint outcomes for two car purchases. For exactly one purchase, add the two paths that give one purchase."
+  },
+  {
+   "t": 2251,
+   "type": "Worked example",
+   "title": "Use dependent branches",
+   "text": "The probability of the second purchase changes with the first decision, so use the appropriate conditional probability on each branch."
+  },
+  {
+   "t": 2641,
+   "type": "Worked example",
+   "title": "Solve for a missing probability",
+   "text": "Use the specified relationship between events to replace the intersection in the addition rule before solving for the unknown."
+  },
+  {
+   "t": 2855,
+   "type": "Worked example",
+   "title": "Find the total probability of a positive test",
+   "text": "Multiply each path that leads to a positive result and add those disjoint path probabilities."
+  },
+  {
+   "t": 3053,
+   "type": "Worked example",
    "title": "Reverse the conditioning",
-   "text": "Use the joint probability and the total probability of a positive result to find the probability of disease given a positive test."
+   "text": "To find the probability of disease given a positive result, divide the true-positive path probability by the probability of any positive result."
   }
  ],
  "sections": [
@@ -105,14 +153,14 @@
      "title": "Reading ‘given’",
      "weak": "I divided by everyone because all the observations are in the table.",
      "better": "For the probability of being tardy given arriving by bus, divide the number of tardy bus riders by the total number of bus riders.",
-     "seek": 1275
+     "seek": 1269
     },
     {
      "kind": "Common trap",
      "title": "Reading ‘or’",
      "weak": "I added the probabilities of A and B.",
      "better": "Subtract the probability of their overlap so outcomes in both events are counted exactly once.",
-     "seek": 1785
+     "seek": 1327
     }
    ]
   }
