@@ -1,0 +1,130 @@
+{
+ "n": 31,
+ "unit": 6,
+ "topic": "",
+ "title": "Unit 2B Random Variables and Probability Distributions Review",
+ "videoId": "ShvNEcdgHLU",
+ "videoTitle": "AP Statistics Unit 2 Review Part B: Random Variables & Probability Distributions | New for 2027 Exam",
+ "intro": "Build and interpret probability models for discrete random variables, binomial counts and Normal measurements.",
+ "moments": [
+  {
+   "t": 0,
+   "type": "Key idea",
+   "title": "Distribution models",
+   "text": "Represent outcomes with a numerical random variable and assign a probability to each possible value."
+  },
+  {
+   "t": 255,
+   "type": "Key idea",
+   "title": "Build probabilities from paths",
+   "text": "Multiply along a path and add the probabilities of paths that produce the same outcome."
+  },
+  {
+   "t": 510,
+   "type": "Key idea",
+   "title": "Read a discrete probability distribution",
+   "text": "Match each possible value of the random variable to its probability."
+  },
+  {
+   "t": 765,
+   "type": "Key idea",
+   "title": "Count equally likely outcomes",
+   "text": "Account for different arrangements that give the same random-variable value."
+  },
+  {
+   "t": 1020,
+   "type": "Key idea",
+   "title": "Expected value",
+   "text": "Use outcomes weighted by their probabilities to calculate the long-run average."
+  },
+  {
+   "t": 1275,
+   "type": "Key idea",
+   "title": "Read calculator statistics",
+   "text": "Identify the population mean and standard deviation for the probability distribution."
+  },
+  {
+   "t": 1530,
+   "type": "Key idea",
+   "title": "Define a binomial count",
+   "text": "The fixed trial count bounds the possible numbers of successes."
+  },
+  {
+   "t": 1785,
+   "type": "Key idea",
+   "title": "Understand the binomial formula",
+   "text": "The combination factor counts arrangements and the probability factors give the chance of each arrangement."
+  },
+  {
+   "t": 2295,
+   "type": "Key idea",
+   "title": "Use binomial calculator outputs",
+   "text": "Choose exact or cumulative probability based on the event described."
+  },
+  {
+   "t": 2550,
+   "type": "Key idea",
+   "title": "Compute a Normal probability",
+   "text": "Translate bounds into an area under the Normal model and check the tail direction."
+  }
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "decision",
+   "tab": "Review guide",
+   "kicker": "AP Statistics review",
+   "title": "What to understand and show",
+   "cards": [
+    {
+     "letter": "1",
+     "name": "Define the random variable",
+     "text": "Name what is counted or measured and include units when the variable is a measurement."
+    },
+    {
+     "letter": "2",
+     "name": "Verify the model",
+     "text": "Check that discrete probabilities are nonnegative and total one. For a binomial model, check binary outcomes, independence, fixed trial count and constant success probability."
+    },
+    {
+     "letter": "3",
+     "name": "Write the event before calculating",
+     "text": "Convert words like at most, more than and at least to the correct inequality and use its endpoints."
+    },
+    {
+     "letter": "4",
+     "name": "Interpret in context",
+     "text": "Describe expected value as a long-run average. For a probability, state the event and the modeled chance of observing it."
+    }
+   ],
+   "columns": []
+  },
+  {
+   "id": "wording",
+   "type": "wording",
+   "tab": "Exam wording",
+   "kicker": "Full-credit responses",
+   "title": "How to earn the marks",
+   "traps": [
+    {
+     "kind": "Common trap",
+     "title": "Meaning of an expected value",
+     "weak": "The expected value is 2.4, so a single trial will produce 2.4.",
+     "better": "Over many repetitions, the mean outcome would approach 2.4. Individual outcomes come from the possible values of the random variable.",
+     "seek": 1020
+    },
+    {
+     "kind": "Common trap",
+     "title": "Binomial endpoints",
+     "weak": "At least three means use one minus the probability of at most three.",
+     "better": "At least three includes three, so subtract the probability of at most two from one.",
+     "seek": 2295
+    }
+   ]
+  }
+ ],
+ "review": {
+  "status": "approved",
+  "flags": []
+ }
+}

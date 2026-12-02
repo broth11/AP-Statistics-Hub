@@ -1,0 +1,65 @@
+{
+ "n": 67,
+ "unit": 6,
+ "topic": "",
+ "title": "Top 5 Tips for Random Variables",
+ "videoId": "fLWYQXvmFFA",
+ "videoTitle": "Top 5 Tips for Random Variables [AP Statistics]",
+ "intro": "Build a discrete distribution and explain how expected value and variability respond to transformations and combinations.",
+ "moments": [
+  {
+   "t": 0,
+   "type": "Overview",
+   "title": "Start the video",
+   "text": "Build a discrete distribution and explain how expected value and variability respond to transformations and combinations."
+  }
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "decision",
+   "tab": "Review guide",
+   "kicker": "AP Statistics review",
+   "title": "What to understand and show",
+   "cards": [
+    {
+     "letter": "1",
+     "name": "Define the possible values",
+     "text": "List the outcomes of the numerical variable and their probabilities. Check that probabilities total one."
+    },
+    {
+     "letter": "2",
+     "name": "Interpret expected value",
+     "text": "Weight the values by their probabilities. State what the resulting long-run average measures in the original context."
+    },
+    {
+     "letter": "3",
+     "name": "Transform a variable",
+     "text": "For $Y=a+bX$, use $\\mu_Y=a+b\\mu_X$ and $\\sigma_Y=|b|\\sigma_X$."
+    },
+    {
+     "letter": "4",
+     "name": "Combine independent variables",
+     "text": "Add or subtract means according to the expression. Add variances for both a sum and a difference of independent variables, then take the square root."
+    }
+   ],
+   "notes": [
+    {
+     "label": "Sample response",
+     "text": "If independent morning and afternoon totals have standard deviations of 3 and 4 cases, the standard deviation of their difference is $\\sqrt{3^2+4^2}=5$ cases."
+    }
+   ],
+   "columns": []
+  }
+ ],
+ "review": {
+  "status": "approved",
+  "flags": [
+   {
+    "kind": "timestamps",
+    "text": "Chapter links beyond the start of the video are pending caption review."
+   }
+  ]
+ },
+ "footer": "Detailed video timestamps are pending."
+}

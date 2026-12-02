@@ -1,0 +1,136 @@
+{
+ "n": 29,
+ "unit": 6,
+ "topic": "",
+ "title": "Unit 1B Collecting Data Review",
+ "videoId": "XaNyNVGVEm8",
+ "videoTitle": "AP Statistics Unit 1 Summary Review Part B: Collecting Data | NEW for 2027 Exam",
+ "intro": "Decide whether a design supports generalization, causation, both or neither. Explain your decision using the actual method.",
+ "moments": [
+  {
+   "t": 0,
+   "type": "Key idea",
+   "title": "Collecting data overview",
+   "text": "Identify how observations enter a study and what the study can tell us."
+  },
+  {
+   "t": 255,
+   "type": "Key idea",
+   "title": "Observational studies",
+   "text": "Consider the difference between observing existing differences and imposing a treatment."
+  },
+  {
+   "t": 510,
+   "type": "Key idea",
+   "title": "Select a simple random sample",
+   "text": "Number the population, choose the required number at random and use the corresponding distinct units."
+  },
+  {
+   "t": 765,
+   "type": "Key idea",
+   "title": "Implement random selection",
+   "text": "Handle repeated labels correctly when sampling without replacement."
+  },
+  {
+   "t": 1020,
+   "type": "Key idea",
+   "title": "Recognize cluster sampling",
+   "text": "Identify pre-existing groups and the units selected within the chosen groups."
+  },
+  {
+   "t": 1275,
+   "type": "Key idea",
+   "title": "Sampling bias",
+   "text": "Look for a group left out of the sampling frame or a decision that changes who responds."
+  },
+  {
+   "t": 1785,
+   "type": "Key idea",
+   "title": "Use a placebo",
+   "text": "A placebo helps separate the effect of expecting treatment from the effect of the treatment itself."
+  },
+  {
+   "t": 2040,
+   "type": "Key idea",
+   "title": "Random assignment and confounding",
+   "text": "Random assignment makes systematic differences between treatment groups less likely."
+  },
+  {
+   "t": 2295,
+   "type": "Key idea",
+   "title": "Block a design",
+   "text": "Form blocks using a variable likely to affect the response, then randomize treatments within blocks."
+  },
+  {
+   "t": 2682,
+   "type": "Key idea",
+   "title": "When data support generalization",
+   "text": "Random sampling supports using a sample to draw conclusions about the population from which it was selected."
+  },
+  {
+   "t": 2805,
+   "type": "Key idea",
+   "title": "Understand a randomized comparison",
+   "text": "Consider how the observed difference compares with differences that can arise from random assignment."
+  }
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "decision",
+   "tab": "Review guide",
+   "kicker": "AP Statistics review",
+   "title": "What to understand and show",
+   "cards": [
+    {
+     "letter": "1",
+     "name": "Describe a repeatable random method",
+     "text": "State whom you label, how you select or assign labels at random and what happens to the selected units."
+    },
+    {
+     "letter": "2",
+     "name": "Distinguish stratifying from blocking",
+     "text": "Strata organize which units are sampled. Blocks organize treatment assignment among units already in an experiment."
+    },
+    {
+     "letter": "3",
+     "name": "Connect bias to the outcome",
+     "text": "Describe who is systematically missed or overrepresented and how their likely responses affect the estimate."
+    },
+    {
+     "letter": "4",
+     "name": "Separate generalization and causation",
+     "text": "Support each type of conclusion with a specific design feature and state which population or study units it concerns."
+    }
+   ],
+   "columns": []
+  },
+  {
+   "id": "wording",
+   "type": "wording",
+   "tab": "Exam wording",
+   "kicker": "Full-credit responses",
+   "title": "How to earn the marks",
+   "traps": [
+    {
+     "kind": "Common trap",
+     "title": "Naming a cluster sample",
+     "weak": "We randomly choose students from each classroom, so it’s a cluster sample.",
+     "better": "Taking a sample from every classroom is stratified sampling. In one-stage cluster sampling, randomly select classrooms and include everyone in the selected classrooms.",
+     "seek": 1020
+    },
+    {
+     "kind": "Common trap",
+     "title": "Explaining the point of random assignment",
+     "weak": "It guarantees that the groups are identical.",
+     "better": "It tends to balance potential confounders across treatment groups so a response difference can more reasonably be attributed to treatment.",
+     "seek": 2040
+    }
+   ]
+  }
+ ],
+ "review": {
+  "status": "approved",
+  "flags": []
+ }
+}

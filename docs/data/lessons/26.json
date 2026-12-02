@@ -1,0 +1,137 @@
+{
+ "n": 26,
+ "unit": 6,
+ "topic": "",
+ "title": "How to Crush FRQ 1",
+ "videoId": "STOsZSDHv-A",
+ "videoTitle": "How to CRUSH AP Statistics FRQ #1 | New AP Statistics Exam Format",
+ "intro": "Read each task verb closely. Use the study design and the data to justify what you can conclude.",
+ "moments": [
+  {
+   "t": 0,
+   "type": "Key idea",
+   "title": "Question overview",
+   "text": "FRQ 1 combines an investigative question, study design and interpretation of data."
+  },
+  {
+   "t": 130,
+   "type": "Key idea",
+   "title": "Skills assessed",
+   "text": "Connect data collection to the scope of a conclusion and identify what a statistical investigation would ask."
+  },
+  {
+   "t": 259,
+   "type": "Key idea",
+   "title": "Task verbs",
+   "text": "Match the response to the verb. An explanation needs a reason tied to the study."
+  },
+  {
+   "t": 365,
+   "type": "Key idea",
+   "title": "Part-by-part preview",
+   "text": "The video outlines the early prompts before moving to comparisons and investigative questions."
+  },
+  {
+   "t": 767,
+   "type": "Key idea",
+   "title": "Read the sampling plans",
+   "text": "Use the selection details in the prompt to distinguish the regions’ sampling plans."
+  },
+  {
+   "t": 906,
+   "type": "Key idea",
+   "title": "Generalization and bias",
+   "text": "Use how respondents entered the sample to evaluate the population claim."
+  },
+  {
+   "t": 1149,
+   "type": "Key idea",
+   "title": "Center and spread",
+   "text": "Use distribution shape or unusual values to justify the summary you choose."
+  },
+  {
+   "t": 1305,
+   "type": "Key idea",
+   "title": "Compare groups using data",
+   "text": "Name both groups and use relevant numerical summaries to compare their commute times."
+  },
+  {
+   "t": 1399,
+   "type": "Key idea",
+   "title": "Write an investigative question",
+   "text": "Use the requested groups, response variable and parameter. Carry the direction of the comparison into the question."
+  },
+  {
+   "t": 1669,
+   "type": "Key idea",
+   "title": "Check possible responses",
+   "text": "Check whether each wording choice asks about the populations and would require statistical evidence."
+  }
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "decision",
+   "tab": "Review guide",
+   "kicker": "AP Statistics review",
+   "title": "What to understand and show",
+   "cards": [
+    {
+     "letter": "1",
+     "name": "Follow the task verb",
+     "text": "Identify with a direct answer. Explain or justify by linking a statistical reason to a fact from the prompt."
+    },
+    {
+     "letter": "2",
+     "name": "State the scope",
+     "text": "Random sampling supports generalization to the population sampled. Random assignment supports a causal conclusion for the study units, subject to the design."
+    },
+    {
+     "letter": "3",
+     "name": "Make the comparison explicit",
+     "text": "Include both groups, the relevant statistic and its direction in context. Refer to shape or unusual values when justifying a resistant summary."
+    },
+    {
+     "letter": "4",
+     "name": "Write an answerable question",
+     "text": "Use the populations, parameter and variable named in the prompt. Use a directional claim only if the prompt calls for one."
+    }
+   ],
+   "columns": []
+  },
+  {
+   "id": "wording",
+   "type": "wording",
+   "tab": "Exam wording",
+   "kicker": "Full-credit responses",
+   "title": "How to earn the marks",
+   "traps": [
+    {
+     "kind": "Common trap",
+     "title": "Generalizing from a biased sample",
+     "weak": "There were thousands of responses, so the sample represents everyone.",
+     "better": "Participation depended on who chose to respond. A large response count does not establish that those respondents represent the target population.",
+     "seek": 906
+    },
+    {
+     "kind": "Common trap",
+     "title": "Comparing centers",
+     "weak": "Group A was higher.",
+     "better": "Group A had a higher median daily commute time than Group B. Give both medians with units when the prompt supplies them.",
+     "seek": 1305
+    },
+    {
+     "kind": "Common trap",
+     "title": "Naming the parameter",
+     "weak": "Are their times different?",
+     "better": "Is there convincing statistical evidence that the mean daily commute time differs between adults living in the two areas?",
+     "seek": 1399
+    }
+   ]
+  }
+ ],
+ "review": {
+  "status": "approved",
+  "flags": []
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "n": 65,
+ "unit": 6,
+ "topic": "",
+ "title": "Normal Distribution with Desmos",
+ "videoId": "YPuIjHqvY0o",
+ "videoTitle": "AP Statistics: Normal Distribution Made EASY (Desmos, TI-84 & NumWorks Tutorial)",
+ "intro": "Translate a Normal probability or percentile into the correct area or bound in Desmos.",
+ "moments": [
+  {
+   "t": 0,
+   "type": "Overview",
+   "title": "Start the video",
+   "text": "Translate a Normal probability or percentile into the correct area or bound in Desmos."
+  }
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "decision",
+   "tab": "Review guide",
+   "kicker": "AP Statistics review",
+   "title": "What to understand and show",
+   "cards": [
+    {
+     "letter": "1",
+     "name": "Write the model",
+     "text": "Name the measured variable and enter the mean and standard deviation. For a sample-statistic distribution, use the standard deviation of that statistic."
+    },
+    {
+     "letter": "2",
+     "name": "Sketch or identify the region",
+     "text": "A probability question supplies a bound and asks for area. A percentile question supplies an area and asks for a bound."
+    },
+    {
+     "letter": "3",
+     "name": "Set the tail correctly",
+     "text": "For the top 12%, use a right-tail area of 0.12 or a left-tail area of 0.88 to find the same cutoff."
+    },
+    {
+     "letter": "4",
+     "name": "Report the requested quantity",
+     "text": "For a probability, state the event. For a cutoff, state the value with the original measurement units."
+    }
+   ],
+   "notes": [
+    {
+     "label": "Sample response",
+     "text": "If daily demand $X$ is approximately Normal with mean 120 and standard deviation 15 orders, $P(X>135)\\approx 0.1587$. About 16% of days are expected to have demand above 135 orders."
+    }
+   ],
+   "columns": []
+  }
+ ],
+ "review": {
+  "status": "approved",
+  "flags": [
+   {
+    "kind": "timestamps",
+    "text": "Chapter links beyond the start of the video are pending caption review."
+   }
+  ]
+ },
+ "footer": "Detailed video timestamps are pending."
+}

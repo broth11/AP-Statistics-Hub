@@ -1,0 +1,161 @@
+{
+ "n": 38,
+ "unit": 6,
+ "topic": "",
+ "title": "How to Crush FRQ 3",
+ "videoId": "rBH2lrokFU0",
+ "videoTitle": "How to CRUSH AP Statistics FRQ #3 | New AP Statistics Exam Format",
+ "intro": "Choose the inference procedure, justify its conditions and write a conclusion that answers the question in context.",
+ "moments": [
+  {
+   "t": 0,
+   "type": "Key idea",
+   "title": "The inference FRQ",
+   "text": "Question 3 asks students to carry out or interpret inference."
+  },
+  {
+   "t": 132,
+   "type": "Key idea",
+   "title": "Choose test or interval",
+   "text": "A test evaluates a claim and an interval estimates a population parameter."
+  },
+  {
+   "t": 251,
+   "type": "Key idea",
+   "title": "Name the procedure",
+   "text": "Identify the variable type, the number of populations and whether the task calls for an interval or a test."
+  },
+  {
+   "t": 333,
+   "type": "Key idea",
+   "title": "State parameters and hypotheses",
+   "text": "Define population parameters in context and write the hypotheses about those parameters."
+  },
+  {
+   "t": 386,
+   "type": "Key idea",
+   "title": "Justify the conditions",
+   "text": "Connect randomization and model conditions to the study or to the counts you can verify."
+  },
+  {
+   "t": 461,
+   "type": "Key idea",
+   "title": "Report results and conclude",
+   "text": "Provide the test statistic and p-value, then use the decision to answer the question in context."
+  },
+  {
+   "t": 528,
+   "type": "Key idea",
+   "title": "The confidence interval version",
+   "text": "The interval version requires the procedure, conditions and interpretation of the endpoints."
+  },
+  {
+   "t": 819,
+   "type": "Key idea",
+   "title": "Read the worked study",
+   "text": "Identify how the commercial versions were assigned and how a response was recorded."
+  },
+  {
+   "t": 1430,
+   "type": "Key idea",
+   "title": "Check expected counts for a test",
+   "text": "Use the pooled estimate to check expected successes and failures for a two-proportion test."
+  },
+  {
+   "t": 1683,
+   "type": "Key idea",
+   "title": "Read the test statistic and p-value",
+   "text": "Record the numerical outputs of the correctly specified test."
+  },
+  {
+   "t": 1878,
+   "type": "Key idea",
+   "title": "Link the decision to the alternative",
+   "text": "Compare the p-value to the significance level and state what the evidence supports."
+  },
+  {
+   "t": 2120,
+   "type": "Key idea",
+   "title": "Bridge from test to interval",
+   "text": "Choose the interval procedure and retain the same group order as in the question."
+  },
+  {
+   "t": 2340,
+   "type": "Key idea",
+   "title": "Use separate estimates for the interval",
+   "text": "Use observed successes and failures and the separate proportions for a two-proportion confidence interval."
+  },
+  {
+   "t": 2490,
+   "type": "Key idea",
+   "title": "Interpret a difference",
+   "text": "Give the confidence level and endpoints, and identify the population proportions being subtracted."
+  }
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "decision",
+   "tab": "Review guide",
+   "kicker": "AP Statistics review",
+   "title": "What to understand and show",
+   "cards": [
+    {
+     "letter": "1",
+     "name": "Choose and name the procedure",
+     "text": "Decide if the question asks for evidence or an estimate. Specify the parameter and whether the design uses one sample, independent samples or paired observations."
+    },
+    {
+     "letter": "2",
+     "name": "Check conditions using the study",
+     "text": "Cite how sampling or assignment was randomized. Check independence and the procedure’s large-count, normality or expected-count condition as applicable."
+    },
+    {
+     "letter": "3",
+     "name": "Show the required output",
+     "text": "For a test, report the test statistic and p-value. For an interval, report the endpoints and maintain the stated subtraction order."
+    },
+    {
+     "letter": "4",
+     "name": "Finish in context",
+     "text": "Compare the p-value to the stated significance level and answer the alternative in context, or report confidence in a range for the population parameter."
+    }
+   ],
+   "columns": []
+  },
+  {
+   "id": "wording",
+   "type": "wording",
+   "tab": "Exam wording",
+   "kicker": "Full-credit responses",
+   "title": "How to earn the marks",
+   "traps": [
+    {
+     "kind": "Common trap",
+     "title": "Pooling in a two-proportion test",
+     "weak": "Both samples have enough actual successes and failures, so the test condition is met.",
+     "better": "Use the pooled sample proportion from both groups to compute the expected successes and failures in each group under equal population proportions.",
+     "seek": 1430
+    },
+    {
+     "kind": "Common trap",
+     "title": "Interpreting a large p-value",
+     "weak": "The groups have the same true response rate.",
+     "better": "The data do not provide convincing evidence that the population response rates differ.",
+     "seek": 1878
+    },
+    {
+     "kind": "Common trap",
+     "title": "Interpreting an interval",
+     "weak": "The difference of the sample proportions is probably in the interval.",
+     "better": "We are 95% confident that the difference in the population proportions, Group A minus Group B, lies between the stated endpoints. Name the measured outcome in your response.",
+     "seek": 2490
+    }
+   ]
+  }
+ ],
+ "review": {
+  "status": "approved",
+  "flags": []
+ }
+}

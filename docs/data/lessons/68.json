@@ -1,0 +1,65 @@
+{
+ "n": 68,
+ "unit": 6,
+ "topic": "",
+ "title": "Top 5 Tips for Basic Probability",
+ "videoId": "6gBi7sa1ZLE",
+ "videoTitle": "TOP 5 Tips for Basic Probability [AP Statistics]",
+ "intro": "Translate probability wording into an event and justify the rule you choose.",
+ "moments": [
+  {
+   "t": 0,
+   "type": "Overview",
+   "title": "Start the video",
+   "text": "Translate probability wording into an event and justify the rule you choose."
+  }
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "decision",
+   "tab": "Review guide",
+   "kicker": "AP Statistics review",
+   "title": "What to understand and show",
+   "cards": [
+    {
+     "letter": "1",
+     "name": "Identify the conditioned group",
+     "text": "For ‘given B,’ use event B as the universe. In a table, divide the count in both events by the total for B."
+    },
+    {
+     "letter": "2",
+     "name": "Use the complement when helpful",
+     "text": "The complement of at least one is none. Compute the simpler event and subtract from one."
+    },
+    {
+     "letter": "3",
+     "name": "Handle overlap for ‘or’",
+     "text": "Add the two probabilities and subtract the intersection. Disjoint events have zero overlap."
+    },
+    {
+     "letter": "4",
+     "name": "Check before multiplying marginals",
+     "text": "The general multiplication rule uses a conditional probability. Multiply the two marginal probabilities when independence has been established."
+    }
+   ],
+   "notes": [
+    {
+     "label": "Sample response",
+     "text": "If 12 of the 40 students who take the bus arrived late, $P(\\text{late}\\mid\\text{bus})=12/40=0.30$. The denominator is everyone in the bus group."
+    }
+   ],
+   "columns": []
+  }
+ ],
+ "review": {
+  "status": "approved",
+  "flags": [
+   {
+    "kind": "timestamps",
+    "text": "Chapter links beyond the start of the video are pending caption review."
+   }
+  ]
+ },
+ "footer": "Detailed video timestamps are pending."
+}

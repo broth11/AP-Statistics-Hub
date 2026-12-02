@@ -1,0 +1,142 @@
+{
+ "n": 60,
+ "unit": 6,
+ "topic": "",
+ "title": "Unit 3 Hypothesis Tests Review",
+ "videoId": "KCLGlu-VsH0",
+ "videoTitle": "AP Statistics Unit 3 Review Part B | Hypothesis Tests for Population Proportions | NEW CED",
+ "intro": "Review one- and two-proportion tests, from the null model to interpreting the p-value and the final decision.",
+ "moments": [
+  {
+   "t": 0,
+   "type": "Key idea",
+   "title": "Hypothesis tests overview",
+   "text": "The video reviews tests about one proportion and the difference between two proportions."
+  },
+  {
+   "t": 92,
+   "type": "Key idea",
+   "title": "Choose hypotheses and a tail",
+   "text": "The null gives the benchmark and the alternative determines which results count as extreme."
+  },
+  {
+   "t": 376,
+   "type": "Key idea",
+   "title": "Build the null model",
+   "text": "Describe the sampling distribution that would apply if the null were true."
+  },
+  {
+   "t": 521,
+   "type": "Key idea",
+   "title": "Check test conditions",
+   "text": "Check randomization, independence and expected successes and failures under the null."
+  },
+  {
+   "t": 918,
+   "type": "Key idea",
+   "title": "Interpret the p-value",
+   "text": "Measure the probability of a result at least as extreme as the observed result, assuming the null is true."
+  },
+  {
+   "t": 1040,
+   "type": "Key idea",
+   "title": "Make a contextual conclusion",
+   "text": "Compare the p-value to the significance level and state whether the evidence supports the alternative."
+  },
+  {
+   "t": 1358,
+   "type": "Key idea",
+   "title": "One-proportion worked test",
+   "text": "Use the recycling example to connect the hypothesized proportion, test statistic and lower-tail area."
+  },
+  {
+   "t": 1634,
+   "type": "Key idea",
+   "title": "Two-sided one-proportion test",
+   "text": "Include equally or more extreme results on either side of the null center."
+  },
+  {
+   "t": 1887,
+   "type": "Key idea",
+   "title": "Move to two proportions",
+   "text": "Define the two population proportions and frame the null as zero difference."
+  },
+  {
+   "t": 2080,
+   "type": "Key idea",
+   "title": "Pooled proportion",
+   "text": "With equal population proportions under the null, estimate their common value using both samples."
+  },
+  {
+   "t": 2340,
+   "type": "Key idea",
+   "title": "Two-proportion worked test",
+   "text": "Use the toy production example to test a directional difference between shifts."
+  },
+  {
+   "t": 2654,
+   "type": "Key idea",
+   "title": "Conclude from the two-proportion test",
+   "text": "Translate the comparison of p-value and significance level into a statement about defect rates."
+  }
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "decision",
+   "tab": "Review guide",
+   "kicker": "AP Statistics review",
+   "title": "What to understand and show",
+   "cards": [
+    {
+     "letter": "1",
+     "name": "Define and hypothesize",
+     "text": "Name the parameter and procedure. State the null with equality and choose the alternative from the research question."
+    },
+    {
+     "letter": "2",
+     "name": "Use the null for expected counts",
+     "text": "Use the hypothesized rate in a one-proportion test and the pooled sample rate in a two-proportion test."
+    },
+    {
+     "letter": "3",
+     "name": "Connect the tail to the alternative",
+     "text": "Use the alternative’s direction to select the appropriate tail or tails. Report the test statistic and p-value."
+    },
+    {
+     "letter": "4",
+     "name": "Give the decision and evidence",
+     "text": "Compare the p-value with the significance level. State whether there is convincing evidence for the claim in context."
+    }
+   ],
+   "columns": []
+  },
+  {
+   "id": "wording",
+   "type": "wording",
+   "tab": "Exam wording",
+   "kicker": "Full-credit responses",
+   "title": "How to earn the marks",
+   "traps": [
+    {
+     "kind": "Common trap",
+     "title": "Interpreting a p-value",
+     "weak": "The p-value is the chance that the null hypothesis is true.",
+     "better": "Assuming the null hypothesis is true, it is the probability of a result at least as extreme as the observed result in the direction or directions specified by the alternative.",
+     "seek": 918
+    },
+    {
+     "kind": "Common trap",
+     "title": "Failing to reject",
+     "weak": "We accept the null and conclude the original proportion is correct.",
+     "better": "The data do not provide convincing evidence for the alternative. State the specific alternative claim and its context.",
+     "seek": 1040
+    }
+   ]
+  }
+ ],
+ "review": {
+  "status": "approved",
+  "flags": []
+ }
+}

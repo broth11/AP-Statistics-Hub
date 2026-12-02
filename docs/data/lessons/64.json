@@ -1,0 +1,65 @@
+{
+ "n": 64,
+ "unit": 6,
+ "topic": "",
+ "title": "Binomial Distribution with Desmos",
+ "videoId": "91e8on9g2P0",
+ "videoTitle": "AP Statistics Binomial Distribution FULL Walkthrough (TI-84, NumWorks & Desmos)",
+ "intro": "Translate a binomial probability into a Desmos calculation and make your model and event clear in an AP response.",
+ "moments": [
+  {
+   "t": 0,
+   "type": "Overview",
+   "title": "Start the video",
+   "text": "Translate a binomial probability into a Desmos calculation and make your model and event clear in an AP response."
+  }
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "decision",
+   "tab": "Review guide",
+   "kicker": "AP Statistics review",
+   "title": "What to understand and show",
+   "cards": [
+    {
+     "letter": "1",
+     "name": "Identify the count",
+     "text": "Define the random variable and decide what counts as success. Check binary outcomes, independent trials, a fixed number of trials and constant success probability."
+    },
+    {
+     "letter": "2",
+     "name": "Set the model inputs",
+     "text": "Use the number of trials and the probability of success on one trial for the two binomial parameters. Choose a cumulative area when the event includes several counts."
+    },
+    {
+     "letter": "3",
+     "name": "Check the integer endpoint",
+     "text": "At most 4 includes 4. More than 4 starts at 5. Write the inequality before entering bounds."
+    },
+    {
+     "letter": "4",
+     "name": "Show what you calculated",
+     "text": "Give the model, its parameters, the requested event and the probability. Interpret the result in context when the prompt asks."
+    }
+   ],
+   "notes": [
+    {
+     "label": "Sample response",
+     "text": "Let $X$ be the number of orders that arrive late among 10 independent orders, each with a 0.20 chance of arriving late. With $X\\sim\\operatorname{Bin}(10,0.20)$, $P(X\\ge 2)=1-P(X\\le 1)\\approx 0.6242$."
+    }
+   ],
+   "columns": []
+  }
+ ],
+ "review": {
+  "status": "approved",
+  "flags": [
+   {
+    "kind": "timestamps",
+    "text": "Chapter links beyond the start of the video are pending caption review."
+   }
+  ]
+ },
+ "footer": "Detailed video timestamps are pending."
+}

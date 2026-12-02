@@ -1,0 +1,148 @@
+{
+ "n": 59,
+ "unit": 6,
+ "topic": "",
+ "title": "Unit 3 Confidence Intervals Review",
+ "videoId": "PY5KgTBAyiM",
+ "videoTitle": "AP Statistics Unit 3 Review Part A | Confidence Intervals for Population Proportions | NEW CED",
+ "intro": "Review one- and two-proportion confidence intervals, including why they work and how to interpret their endpoints.",
+ "moments": [
+  {
+   "t": 0,
+   "type": "Key idea",
+   "title": "Confidence intervals overview",
+   "text": "The video reviews estimation for one population proportion and a difference of two population proportions."
+  },
+  {
+   "t": 130,
+   "type": "Key idea",
+   "title": "Estimation and testing",
+   "text": "An interval estimates a plausible range of parameter values. A test weighs evidence about a claim."
+  },
+  {
+   "t": 196,
+   "type": "Key idea",
+   "title": "Conditions for a one-proportion interval",
+   "text": "Connect random sampling and independence to the design, then check the observed counts."
+  },
+  {
+   "t": 362,
+   "type": "Key idea",
+   "title": "The critical value",
+   "text": "The standard Normal cutoffs give the critical value used for the chosen confidence level."
+  },
+  {
+   "t": 520,
+   "type": "Key idea",
+   "title": "Construct the interval",
+   "text": "Use the sample proportion as the center and add and subtract the margin of error."
+  },
+  {
+   "t": 649,
+   "type": "Key idea",
+   "title": "Repeated-sampling confidence",
+   "text": "Confidence describes long-run coverage from the method over repeated samples."
+  },
+  {
+   "t": 836,
+   "type": "Key idea",
+   "title": "One-proportion example",
+   "text": "Use the teacher survey to work through conditions, calculation and interpretation."
+  },
+  {
+   "t": 968,
+   "type": "Key idea",
+   "title": "Interpret endpoints",
+   "text": "State the confidence level and interpret the interval as a range for the population proportion."
+  },
+  {
+   "t": 1228,
+   "type": "Key idea",
+   "title": "Choose a sample size",
+   "text": "Rearrange the margin-of-error expression to find the minimum whole-number sample size."
+  },
+  {
+   "t": 1549,
+   "type": "Key idea",
+   "title": "Two-proportion example",
+   "text": "Use separate sample proportions and sample sizes in the standard error of their difference."
+  },
+  {
+   "t": 1686,
+   "type": "Key idea",
+   "title": "Interpret a difference",
+   "text": "Keep track of the group order when describing the endpoints of a confidence interval for a difference."
+  },
+  {
+   "t": 1925,
+   "type": "Key idea",
+   "title": "Decide what zero tells you",
+   "text": "An interval that contains zero leaves no difference among the plausible values."
+  },
+  {
+   "t": 2001,
+   "type": "Key idea",
+   "title": "Formula sheet",
+   "text": "Match the general interval formula to the statistic, critical value and standard error for the procedure."
+  }
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "decision",
+   "tab": "Review guide",
+   "kicker": "AP Statistics review",
+   "title": "What to understand and show",
+   "cards": [
+    {
+     "letter": "1",
+     "name": "Define the target",
+     "text": "Name the one-proportion or two-proportion z interval. Define the parameter in context and state the subtraction order for two groups."
+    },
+    {
+     "letter": "2",
+     "name": "Verify observed counts",
+     "text": "Check random sampling or assignment, the relevant independence conditions and at least 10 observed successes and 10 observed failures in each sample."
+    },
+    {
+     "letter": "3",
+     "name": "Show the interval",
+     "text": "Report the endpoints. A larger sample reduces the standard error and a higher confidence level increases the critical value."
+    },
+    {
+     "letter": "4",
+     "name": "Interpret in context",
+     "text": "State the confidence level, endpoints and population parameter. If comparing groups, use the sign and whether zero is included to support your claim."
+    }
+   ],
+   "columns": []
+  },
+  {
+   "id": "wording",
+   "type": "wording",
+   "tab": "Exam wording",
+   "kicker": "Full-credit responses",
+   "title": "How to earn the marks",
+   "traps": [
+    {
+     "kind": "Common trap",
+     "title": "Interpreting 98% confidence",
+     "weak": "There is a 98% probability that this particular interval contains the true proportion.",
+     "better": "If we kept drawing random samples in the same way and building intervals with this method, about 98% of the resulting intervals would contain the true proportion.",
+     "seek": 1029
+    },
+    {
+     "kind": "Common trap",
+     "title": "An interval includes zero",
+     "weak": "Since zero is in the interval, the two population proportions are equal.",
+     "better": "The data do not provide convincing evidence of a difference at the corresponding two-sided significance level, given that zero is a plausible value.",
+     "seek": 1925
+    }
+   ]
+  }
+ ],
+ "review": {
+  "status": "approved",
+  "flags": []
+ }
+}

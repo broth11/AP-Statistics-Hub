@@ -1,0 +1,124 @@
+{
+ "n": 30,
+ "unit": 6,
+ "topic": "",
+ "title": "Unit 2A Categorical Variables and Probability Review",
+ "videoId": "im1o4yDSyNI",
+ "videoTitle": "AP Statistics Unit 2 Review Part A: Two Categorical Variables & Probability | New for 2027 Exam",
+ "intro": "Use two-way tables, event notation and tree diagrams to connect probability calculations to the context.",
+ "moments": [
+  {
+   "t": 0,
+   "type": "Key idea",
+   "title": "Categorical variables and probability",
+   "text": "The review starts with two-way tables and moves to event relationships."
+  },
+  {
+   "t": 255,
+   "type": "Key idea",
+   "title": "Read joint, marginal and conditional proportions",
+   "text": "Identify the numerator and choose the denominator from the population named in the question."
+  },
+  {
+   "t": 510,
+   "type": "Key idea",
+   "title": "Compare conditional distributions",
+   "text": "Compare the same response across categories to assess a possible association."
+  },
+  {
+   "t": 1020,
+   "type": "Key idea",
+   "title": "Simulate repeated outcomes",
+   "text": "Use random trials that model the situation and estimate a probability from the share of repetitions meeting the criterion."
+  },
+  {
+   "t": 1275,
+   "type": "Key idea",
+   "title": "Identify the event after ‘given’",
+   "text": "The conditioning event is the restricted set on which the probability is based."
+  },
+  {
+   "t": 1530,
+   "type": "Key idea",
+   "title": "Test for independence",
+   "text": "For independent events, the joint probability is the product of the marginal probabilities."
+  },
+  {
+   "t": 1785,
+   "type": "Key idea",
+   "title": "Avoid double counting",
+   "text": "When finding an inclusive ‘or’, subtract the intersection from the sum of the probabilities."
+  },
+  {
+   "t": 2295,
+   "type": "Key idea",
+   "title": "Read a probability tree",
+   "text": "Follow a path for a joint event and add relevant disjoint paths for a total."
+  },
+  {
+   "t": 3060,
+   "type": "Key idea",
+   "title": "Reverse the conditioning",
+   "text": "Use the joint probability and the total probability of a positive result to find the probability of disease given a positive test."
+  }
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "decision",
+   "tab": "Review guide",
+   "kicker": "AP Statistics review",
+   "title": "What to understand and show",
+   "cards": [
+    {
+     "letter": "1",
+     "name": "Choose the denominator first",
+     "text": "Use the grand total for a joint or marginal relative frequency. For a conditional frequency, divide by the total for the given group."
+    },
+    {
+     "letter": "2",
+     "name": "Compare like with like",
+     "text": "When assessing association, compare the same outcome across at least two conditional groups using values and context."
+    },
+    {
+     "letter": "3",
+     "name": "Use a rule that fits the events",
+     "text": "For intersections, multiply along a tree or use a conditional probability. For unions, account for overlap."
+    },
+    {
+     "letter": "4",
+     "name": "Justify independence",
+     "text": "Check whether conditioning changes the probability, or show the joint probability equals the product of the marginals."
+    }
+   ],
+   "columns": []
+  },
+  {
+   "id": "wording",
+   "type": "wording",
+   "tab": "Exam wording",
+   "kicker": "Full-credit responses",
+   "title": "How to earn the marks",
+   "traps": [
+    {
+     "kind": "Common trap",
+     "title": "Reading ‘given’",
+     "weak": "I divided by everyone because all the observations are in the table.",
+     "better": "For the probability of being tardy given arriving by bus, divide the number of tardy bus riders by the total number of bus riders.",
+     "seek": 1275
+    },
+    {
+     "kind": "Common trap",
+     "title": "Reading ‘or’",
+     "weak": "I added the probabilities of A and B.",
+     "better": "Subtract the probability of their overlap so outcomes in both events are counted exactly once.",
+     "seek": 1785
+    }
+   ]
+  }
+ ],
+ "review": {
+  "status": "approved",
+  "flags": []
+ }
+}

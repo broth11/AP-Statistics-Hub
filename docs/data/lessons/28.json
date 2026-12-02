@@ -1,0 +1,124 @@
+{
+ "n": 28,
+ "unit": 6,
+ "topic": "",
+ "title": "Unit 1A Exploring One-Variable Data Review",
+ "videoId": "y3-_cbFkq0Q",
+ "videoTitle": "AP Statistics Unit 1 Summary Review Part A: Exploring One-Variable Data | New for 2027 AP Exam",
+ "intro": "Read, describe and compare one-variable distributions and choose summaries that fit the shape of the data.",
+ "moments": [
+  {
+   "t": 0,
+   "type": "Key idea",
+   "title": "Review scope",
+   "text": "The lesson reviews variable types, distribution displays and numerical summaries."
+  },
+  {
+   "t": 255,
+   "type": "Key idea",
+   "title": "Variable type",
+   "text": "A numerical code can be categorical if its value acts as a label."
+  },
+  {
+   "t": 510,
+   "type": "Key idea",
+   "title": "Read histogram bins",
+   "text": "Use bin boundaries and the frequency scale to describe an interval of values."
+  },
+  {
+   "t": 765,
+   "type": "Key idea",
+   "title": "Cumulative relative frequency",
+   "text": "A steeper segment indicates that more observations accumulate over that range."
+  },
+  {
+   "t": 1020,
+   "type": "Key idea",
+   "title": "Describe shape and unusual features",
+   "text": "Use the tails, peaks, gaps and unusual values as evidence for your description."
+  },
+  {
+   "t": 1275,
+   "type": "Key idea",
+   "title": "Mean versus median",
+   "text": "Skew and extreme values affect the mean more strongly than the median."
+  },
+  {
+   "t": 1530,
+   "type": "Key idea",
+   "title": "Check for potential outliers",
+   "text": "Use the specified outlier rule and show the fence when using the interquartile range."
+  },
+  {
+   "t": 1785,
+   "type": "Key idea",
+   "title": "Read a modified boxplot",
+   "text": "Distinguish the whisker endpoint from any outliers shown beyond it."
+  },
+  {
+   "t": 2040,
+   "type": "Key idea",
+   "title": "Limits of summary information",
+   "text": "A five-number summary can establish the presence of an outlier without identifying how many there are."
+  }
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "decision",
+   "tab": "Review guide",
+   "kicker": "AP Statistics review",
+   "title": "What to understand and show",
+   "cards": [
+    {
+     "letter": "1",
+     "name": "Describe the distribution in context",
+     "text": "Name the variable and give relevant shape, center, spread and unusual features with units."
+    },
+    {
+     "letter": "2",
+     "name": "Justify summaries",
+     "text": "Use the median and IQR when resistance to skew or outliers is important. Use the mean and standard deviation when appropriate for the distribution and question."
+    },
+    {
+     "letter": "3",
+     "name": "Show both groups when comparing",
+     "text": "Compare the same feature across distributions using values and words such as greater, more variable or similarly shaped."
+    },
+    {
+     "letter": "4",
+     "name": "Use graphs only for what they show",
+     "text": "A boxplot gives quartiles and highlights potential outliers. Use a distribution plot when you need to see peaks or individual values."
+    }
+   ],
+   "columns": []
+  },
+  {
+   "id": "wording",
+   "type": "wording",
+   "tab": "Exam wording",
+   "kicker": "Full-credit responses",
+   "title": "How to earn the marks",
+   "traps": [
+    {
+     "kind": "Common trap",
+     "title": "Choosing a statistical summary",
+     "weak": "I would use the median because the median is better.",
+     "better": "The larger high-end values pull the mean upward. The median is resistant to those values and better represents a typical observation here.",
+     "seek": 1275
+    },
+    {
+     "kind": "Common trap",
+     "title": "Showing an outlier calculation",
+     "weak": "38 is away from the rest so it’s an outlier.",
+     "better": "Compute the upper fence as $Q_3+1.5\\,\\mathrm{IQR}$ and compare 38 to that fence. Use the given quartiles in your working.",
+     "seek": 1785
+    }
+   ]
+  }
+ ],
+ "review": {
+  "status": "approved",
+  "flags": []
+ }
+}
