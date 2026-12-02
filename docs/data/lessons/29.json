@@ -62,10 +62,10 @@
    "text": "Form blocks using a variable likely to affect the response, then randomize treatments within blocks."
   },
   {
-   "t": 2590,
+   "t": 2682,
    "type": "Key idea",
-   "title": "What can the study conclude?",
-   "text": "Tie generalization and cause and effect to the sampling and assignment mechanisms."
+   "title": "When data support generalization",
+   "text": "Random sampling supports using a sample to draw conclusions about the population from which it was selected."
   },
   {
    "t": 2805,
