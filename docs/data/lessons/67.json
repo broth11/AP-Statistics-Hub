@@ -10,8 +10,62 @@
   {
    "t": 0,
    "type": "Overview",
-   "title": "Start the video",
-   "text": "Build a discrete distribution and explain how expected value and variability respond to transformations and combinations."
+   "title": "Discrete random variables",
+   "text": "The review explains how to construct a probability distribution and interpret its mean and standard deviation."
+  },
+  {
+   "t": 55,
+   "type": "Definition",
+   "title": "Distinguish discrete and continuous variables",
+   "text": "A discrete random variable has listable values. A continuous variable can take values throughout an interval."
+  },
+  {
+   "t": 103,
+   "type": "Concept",
+   "title": "Tip 1. Read or construct the probability distribution",
+   "text": "List each possible value with its probability, and verify that those probabilities add to one."
+  },
+  {
+   "t": 194,
+   "type": "Procedure",
+   "title": "Use the complement for ‘at least one’",
+   "text": "Find the probability of zero, then subtract that probability from one."
+  },
+  {
+   "t": 251,
+   "type": "Worked example",
+   "title": "Create a distribution from conditional probabilities",
+   "text": "Multiply along each race-tree path and combine the paths that result in the same number of wins."
+  },
+  {
+   "t": 461,
+   "type": "Formula",
+   "title": "Tip 2. Calculate expected value",
+   "text": "Multiply each value by its probability and sum the products. Interpret the result as an average across repeated runs."
+  },
+  {
+   "t": 628,
+   "type": "Formula",
+   "title": "Tip 3. Calculate standard deviation",
+   "text": "Square each deviation from the mean, weight it by its probability, sum the results and take the square root."
+  },
+  {
+   "t": 695,
+   "type": "Calculator",
+   "title": "Use probabilities as weights",
+   "text": "Enter the values and probabilities in separate lists and read the population standard deviation for the weighted distribution."
+  },
+  {
+   "t": 795,
+   "type": "Concept",
+   "title": "Tip 4. Changes of scale and location",
+   "text": "Adding a constant shifts the mean. Multiplying by a positive unit conversion factor scales both the mean and standard deviation."
+  },
+  {
+   "t": 989,
+   "type": "Optional",
+   "title": "Tip 5. Combining random variables",
+   "text": "This is the start of the legacy combining-random-variables section. That topic was removed from the revised AP Statistics course."
   }
  ],
  "sections": [
@@ -54,12 +108,6 @@
  ],
  "review": {
   "status": "approved",
-  "flags": [
-   {
-    "kind": "timestamps",
-    "text": "Chapter links beyond the start of the video are pending caption review."
-   }
-  ]
- },
- "footer": "Detailed video timestamps are pending."
+  "flags": []
+ }
 }

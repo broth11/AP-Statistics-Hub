@@ -9,63 +9,105 @@
  "moments": [
   {
    "t": 0,
-   "type": "Key idea",
+   "type": "Overview",
    "title": "Distribution models",
-   "text": "Represent outcomes with a numerical random variable and assign a probability to each possible value."
+   "text": "Connect numerical outcomes to their probabilities, then review binomial and Normal models."
   },
   {
-   "t": 255,
-   "type": "Key idea",
-   "title": "Build probabilities from paths",
-   "text": "Multiply along a path and add the probabilities of paths that produce the same outcome."
+   "t": 157,
+   "type": "Worked example",
+   "title": "Build a distribution from race outcomes",
+   "text": "Use conditional branch probabilities for consecutive races. Combine all paths that give the same number of wins."
+  },
+  {
+   "t": 388,
+   "type": "Worked example",
+   "title": "Read probabilities from a discrete model",
+   "text": "When the random variable can take only one value per play, add the probabilities of the requested distinct outcomes."
   },
   {
    "t": 510,
-   "type": "Key idea",
+   "type": "Concept",
    "title": "Read a discrete probability distribution",
-   "text": "Match each possible value of the random variable to its probability."
+   "text": "For the teacher-interview example, match each possible value of the random variable to its probability."
   },
   {
    "t": 765,
-   "type": "Key idea",
-   "title": "Count equally likely outcomes",
-   "text": "Account for different arrangements that give the same random-variable value."
+   "type": "Worked example",
+   "title": "Count the ordered outcomes",
+   "text": "Account for the distinct orders that yield the same total. Outcomes that look similar can contribute separate probability paths."
   },
   {
-   "t": 1020,
-   "type": "Key idea",
-   "title": "Expected value",
-   "text": "Use outcomes weighted by their probabilities to calculate the long-run average."
+   "t": 905,
+   "type": "Concept",
+   "title": "Describe a probability distribution",
+   "text": "Use the distribution’s shape and numerical summaries to describe likely outcomes and their variability."
   },
   {
-   "t": 1275,
-   "type": "Key idea",
-   "title": "Read calculator statistics",
-   "text": "Identify the population mean and standard deviation for the probability distribution."
+   "t": 1009,
+   "type": "Formula",
+   "title": "Calculate and interpret expected value",
+   "text": "Multiply each outcome by its probability and sum the products. Interpret the result as a long-run average."
   },
   {
-   "t": 1530,
-   "type": "Key idea",
-   "title": "Define a binomial count",
-   "text": "The fixed trial count bounds the possible numbers of successes."
+   "t": 1061,
+   "type": "Formula",
+   "title": "Calculate standard deviation",
+   "text": "Find the probability-weighted squared deviations from the mean and take the square root."
   },
   {
-   "t": 1785,
-   "type": "Key idea",
-   "title": "Understand the binomial formula",
-   "text": "The combination factor counts arrangements and the probability factors give the chance of each arrangement."
+   "t": 1256,
+   "type": "Calculator",
+   "title": "Enter outcomes and probability weights",
+   "text": "Use one list for values and a second list for their probabilities. Read the distribution mean and population standard deviation."
   },
   {
-   "t": 2295,
-   "type": "Key idea",
-   "title": "Use binomial calculator outputs",
-   "text": "Choose exact or cumulative probability based on the event described."
+   "t": 1359,
+   "type": "Definition",
+   "title": "Identify a binomial count",
+   "text": "Confirm two outcomes per trial, independence, a fixed trial count and a constant probability of success."
   },
   {
-   "t": 2550,
-   "type": "Key idea",
-   "title": "Compute a Normal probability",
-   "text": "Translate bounds into an area under the Normal model and check the tail direction."
+   "t": 1777,
+   "type": "Formula",
+   "title": "Explain the binomial formula",
+   "text": "The combination factor counts arrangements. The remaining factors give the probability of one arrangement."
+  },
+  {
+   "t": 1975,
+   "type": "Calculator",
+   "title": "Calculate a single binomial probability",
+   "text": "Use an exact-probability output for one success count and check that the selected count matches the question."
+  },
+  {
+   "t": 2099,
+   "type": "Calculator",
+   "title": "Calculate a cumulative binomial probability",
+   "text": "Check which counts the cumulative output includes. Use a complement for an upper-tail event when needed."
+  },
+  {
+   "t": 2359,
+   "type": "Formula",
+   "title": "Interpret binomial mean and spread",
+   "text": "Use $np$ and $\\sqrt{np(1-p)}$ for the distribution of the count, and describe each in the context of repeated runs."
+  },
+  {
+   "t": 2434,
+   "type": "Concept",
+   "title": "Use a Normal model for measurements",
+   "text": "Represent probabilities by areas over intervals. A single exact value has zero probability under a continuous model."
+  },
+  {
+   "t": 2572,
+   "type": "Worked example",
+   "title": "Find a Normal probability from a value",
+   "text": "Use the savings example to turn a dollar amount into a tail area."
+  },
+  {
+   "t": 2642,
+   "type": "Worked example",
+   "title": "Find a Normal value from a probability",
+   "text": "Start from a tail proportion and find its cutoff on the original dollar scale."
   }
  ],
  "sections": [
@@ -111,14 +153,14 @@
      "title": "Meaning of an expected value",
      "weak": "The expected value is 2.4, so a single trial will produce 2.4.",
      "better": "Over many repetitions, the mean outcome would approach 2.4. Individual outcomes come from the possible values of the random variable.",
-     "seek": 1020
+     "seek": 1009
     },
     {
      "kind": "Common trap",
      "title": "Binomial endpoints",
      "weak": "At least three means use one minus the probability of at most three.",
      "better": "At least three includes three, so subtract the probability of at most two from one.",
-     "seek": 2295
+     "seek": 2099
     }
    ]
   }

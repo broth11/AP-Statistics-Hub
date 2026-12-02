@@ -10,8 +10,86 @@
   {
    "t": 0,
    "type": "Overview",
-   "title": "Start the video",
-   "text": "Translate a Normal probability or percentile into the correct area or bound in Desmos."
+   "title": "Normal model review",
+   "text": "The tutorial works through areas, percentile cutoffs and a probability for a sample mean."
+  },
+  {
+   "t": 95,
+   "type": "Concept",
+   "title": "Name the individual measurement model",
+   "text": "The first examples model individual red fox weights using mean 11 lb and standard deviation 1.34 lb."
+  },
+  {
+   "t": 139,
+   "type": "Worked example",
+   "title": "Find the proportion between two weights",
+   "text": "The target is the area between 9.5 and 12 lb under the distribution of individual weights."
+  },
+  {
+   "t": 154,
+   "type": "Calculator",
+   "title": "Set up the Normal model in Desmos",
+   "text": "Build the distribution on the original weight scale and enter both bounds for the middle area."
+  },
+  {
+   "t": 289,
+   "type": "Procedure",
+   "title": "Standardize both bounds",
+   "text": "The same area can be found by converting both weights to z-scores and using the standard Normal distribution."
+  },
+  {
+   "t": 466,
+   "type": "Worked example",
+   "title": "Find the proportion above a weight",
+   "text": "Use the right tail above 13 lb. Including the endpoint makes no difference in a continuous model."
+  },
+  {
+   "t": 626,
+   "type": "Worked example",
+   "title": "Find the proportion below a weight",
+   "text": "Use the left tail below 10.2 lb and report the area as a proportion of red fox weights under the model."
+  },
+  {
+   "t": 768,
+   "type": "Definition",
+   "title": "Interpret the 85th percentile",
+   "text": "Find the weight with 85% of the model area below it. The answer is a weight in pounds."
+  },
+  {
+   "t": 818,
+   "type": "Calculator",
+   "title": "Desmos for an inverse Normal calculation",
+   "text": "Switch from Area to Bounds. Use a left-tail area of 0.85 to find the 85th-percentile weight."
+  },
+  {
+   "t": 1049,
+   "type": "Worked example",
+   "title": "Find the cutoff for the heaviest 1%",
+   "text": "Use a right-tail area of 0.01, or equivalently a left-tail area of 0.99."
+  },
+  {
+   "t": 1217,
+   "type": "Worked example",
+   "title": "Switch from individuals to sample means",
+   "text": "The new question concerns the average weight of 40 Arctic foxes. Model the sampling distribution of that mean."
+  },
+  {
+   "t": 1306,
+   "type": "Formula",
+   "title": "Find the spread of the sample mean",
+   "text": "Keep the population mean as the center and use $\\sigma/\\sqrt{n}$ as the spread for independent observations."
+  },
+  {
+   "t": 1362,
+   "type": "Calculator",
+   "title": "Enter the sampling distribution in Desmos",
+   "text": "Use the mean and standard deviation of the sample mean and find the right-tail area above 12.3 lb."
+  },
+  {
+   "t": 1526,
+   "type": "Exam wording",
+   "title": "Match the model to the quantity in the prompt",
+   "text": "Identify whether the random quantity is an individual measurement or a sample mean before choosing the spread and the Normal approximation."
   }
  ],
  "sections": [
@@ -47,6 +125,10 @@
     {
      "label": "Sample response",
      "text": "If daily demand $X$ is approximately Normal with mean 120 and standard deviation 15 orders, $P(X>135)\\approx 0.1587$. About 16% of days are expected to have demand above 135 orders."
+    },
+    {
+     "label": "Sample means",
+     "text": "The last example models $\\bar X$ for samples of 40. Use $\\sigma/\\sqrt{40}$ for its standard deviation, and explain why a Normal approximation is reasonable for the sample mean."
     }
    ],
    "columns": []
@@ -54,12 +136,6 @@
  ],
  "review": {
   "status": "approved",
-  "flags": [
-   {
-    "kind": "timestamps",
-    "text": "Chapter links beyond the start of the video are pending caption review."
-   }
-  ]
- },
- "footer": "Detailed video timestamps are pending."
+  "flags": []
+ }
 }
