@@ -9,45 +9,117 @@
  "moments": [
   {
    "t": 0,
-   "type": "Key idea",
-   "title": "Unit overview",
-   "text": "The review connects one-variable descriptions with the way the data were collected."
+   "type": "Overview",
+   "title": "Full Unit 1 review",
+   "text": "Review one-variable data, then move to collecting data, sampling bias and experiments."
   },
   {
-   "t": 255,
-   "type": "Key idea",
-   "title": "Populations and samples",
-   "text": "Distinguish a population parameter from a statistic calculated from sample data."
+   "t": 100,
+   "type": "Concept",
+   "title": "From data to an investigative question",
+   "text": "Connect the data collected to an answerable question about a larger population."
   },
   {
-   "t": 510,
-   "type": "Key idea",
-   "title": "Describe distribution shape",
-   "text": "Use the direction of the tail and the number of peaks to describe what the graph shows."
+   "t": 170,
+   "type": "Definition",
+   "title": "Identify the variable type",
+   "text": "Distinguish categories from measured or counted numerical quantities. A number can serve as a label."
   },
   {
-   "t": 765,
-   "type": "Key idea",
-   "title": "Read a five-number summary",
-   "text": "Use the minimum, quartiles, median and maximum to interpret the dataset and its boxplot."
+   "t": 243,
+   "type": "Concept",
+   "title": "Match populations and samples to summaries",
+   "text": "A parameter describes a population. A statistic is calculated from sample data."
   },
   {
-   "t": 1020,
-   "type": "Key idea",
-   "title": "Census or sample",
-   "text": "Distinguish collecting data on everyone from collecting a sample to learn about the population."
+   "t": 306,
+   "type": "Procedure",
+   "title": "Build a frequency or relative frequency table",
+   "text": "Use counts for frequency and divide each count by the total when reporting proportions."
   },
   {
-   "t": 1275,
-   "type": "Key idea",
-   "title": "Identify a source of bias",
-   "text": "Explain how a sampling process can systematically shift the statistic away from the parameter."
+   "t": 374,
+   "type": "Visual",
+   "title": "Choose a graph for categorical data",
+   "text": "Use the category counts or proportions to compare groups in a bar chart."
   },
   {
-   "t": 1530,
-   "type": "Key idea",
-   "title": "Matched pairs",
-   "text": "Compare related observations within pairs or compare each participant’s two responses."
+   "t": 427,
+   "type": "Visual",
+   "title": "Choose a graph for quantitative data",
+   "text": "Read the scale and note whether the display preserves individual observations or groups them into intervals."
+  },
+  {
+   "t": 491,
+   "type": "Concept",
+   "title": "Describe a distribution",
+   "text": "State shape, center, spread and notable features in context. Name skew by the direction of the longer tail."
+  },
+  {
+   "t": 561,
+   "type": "Formula",
+   "title": "Choose and interpret numerical summaries",
+   "text": "Use the mean and standard deviation or the median and IQR as appropriate for the distribution."
+  },
+  {
+   "t": 763,
+   "type": "Visual",
+   "title": "Use the five-number summary",
+   "text": "Read the quartiles and median from a boxplot. Distinguish its whiskers from potential outliers."
+  },
+  {
+   "t": 835,
+   "type": "Exam wording",
+   "title": "Compare distributions directly",
+   "text": "Use the same feature for both groups and refer to numerical evidence or units when available."
+  },
+  {
+   "t": 899,
+   "type": "Formula",
+   "title": "Compare relative positions with z-scores",
+   "text": "State how many standard deviations an individual value is above or below its group mean."
+  },
+  {
+   "t": 962,
+   "type": "Exam wording",
+   "title": "Write the investigative question",
+   "text": "Name the population, variable and quantity of interest clearly enough that data could answer the question."
+  },
+  {
+   "t": 1061,
+   "type": "Design",
+   "title": "Distinguish an observational study from an experiment",
+   "text": "Identify whether researchers assigned treatments or observed the groups as they were."
+  },
+  {
+   "t": 1130,
+   "type": "Design",
+   "title": "Choose and describe a random sample",
+   "text": "State how units are chosen. A stratified sample takes some units from every stratum. A one-stage cluster sample takes every unit in selected clusters."
+  },
+  {
+   "t": 1268,
+   "type": "Concept",
+   "title": "Explain a potential source of bias",
+   "text": "Identify who is left out or more likely to respond and describe why that could change the results."
+  },
+  {
+   "t": 1347,
+   "type": "Design",
+   "title": "Plan an experiment",
+   "text": "Identify experimental units, treatments, the response variable and the method of random assignment."
+  },
+  {
+   "t": 1488,
+   "type": "Design",
+   "title": "Use blocks or matched pairs",
+   "text": "Group similar experimental units before assigning treatments at random within each block or pair."
+  },
+  {
+   "t": 1571,
+   "type": "Exam wording",
+   "title": "Justify the scope of inference",
+   "text": "Check for random selection before generalizing and random assignment before drawing a causal conclusion."
   }
  ],
  "sections": [
@@ -93,14 +165,14 @@
      "title": "Naming skew",
      "weak": "Most values are on the left, so the distribution is left-skewed.",
      "better": "If the tail extends to the right, the distribution is right-skewed. Describe where typical values lie separately.",
-     "seek": 510
+     "seek": 491
     },
     {
      "kind": "Common trap",
      "title": "Explaining bias",
      "weak": "It’s biased because the sample is small.",
      "better": "Identify a design feature that systematically favors a response. A small sample on its own increases sampling variability.",
-     "seek": 1275
+     "seek": 1268
     }
    ]
   }
